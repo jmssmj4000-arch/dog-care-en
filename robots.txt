@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jmssmj4000-arch.github.io/dog-care-en/sitemap.xml

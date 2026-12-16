@@ -1,0 +1,1885 @@
+<!DOCTYPE html>
+<html lang="en" data-wide>
+<head>
+<meta charset="utf-8">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHQD0YY32P"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZHQD0YY32P');
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Dog Care Quest Log · XP quests, 18 treat recipes, RER feeding, senior dog & vaccine tracker</title>
+<meta name="description" content="Raise your dog like an RPG character. Daily quests earn XP and levels, a 12-badge collection, 18 home-cooked treat recipes with g/oz and °C/°F toggle, RER feeding calculator, senior dog (DISHAAL) screening, vaccine & heartworm calendar, and 28 toxic foods. Everything stays in your browser.">
+<meta name="keywords" content="dog care app, puppy quest log, dog treat recipes, RER dog feeding calculator, senior dog dementia checklist, DISHAAL, dog vaccine schedule, heartworm prevention tracker, toxic foods for dogs, microchip ID">
+<meta name="google-site-verification" content="Y-B7EjCHzSYkXkA9_Phy3hUdiy5Cy7ywzFoOMxI6_4U">
+<link rel="canonical" href="https://jmssmj4000-arch.github.io/dog-care-en/">
+<meta property="og:title" content="Dog Care Quest Log · raise your dog like an RPG">
+<meta property="og:description" content="Daily quests, XP and badges, 18 treat recipes, RER feeding calculator, senior dog screening, vaccine calendar and 28 toxic foods — all in one screen.">
+<meta property="og:url" content="https://jmssmj4000-arch.github.io/dog-care-en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Dog Care Quest Log">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Dog Care Quest Log · raise your dog like an RPG">
+<meta name="twitter:description" content="Daily quests + XP, 18 treat recipes, RER feeding calculator, senior dog screening, vaccine tracker, 28 toxic foods.">
+<meta name="theme-color" content="#FBF4E8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect width=%2732%27 height=%2732%27 rx=%278%27 fill=%27%23F5E4CB%27/%3E%3Ctext x=%2716%27 y=%2723%27 font-size=%2719%27 text-anchor=%27middle%27%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --paper:#FBF4E8; --paper2:#F4E8D4; --glass:rgba(251,244,232,.90);
+  --card:#FFFDF8; --card2:#FBF3E4;
+  --ink:#3B2F27; --ink2:#6B5B4E; --ink3:#9A8878;
+  --line:#E8D9C0; --line2:#F0E5D2;
+  --tang:#E8712B; --tang-d:#C45818; --tang-soft:#FCE7D4;
+  --honey:#EFAF43; --honey-soft:#FCF0D4;
+  --leaf:#54824F; --leaf-d:#3F6639; --leaf-soft:#E3ECDD;
+  --sea:#4A82A3; --sea-soft:#DDEAF1;
+  --berry:#BF4738; --berry-soft:#F9E1DC;
+  --violet:#7C6BA8; --violet-soft:#ECE7F5;
+  --shadow:0 1px 1px rgba(94,66,34,.05), 0 10px 24px -18px rgba(94,66,34,.55);
+  --r:18px; --r2:14px;
+  --head:"Baloo 2","Jua","Pretendard",system-ui,-apple-system,"Apple SD Gothic Neo",sans-serif;
+  --body:"Pretendard",system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Color Emoji","Apple Color Emoji","Segoe UI Emoji",sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --paper:#191512; --paper2:#221C17; --glass:rgba(25,21,18,.90);
+    --card:#241E19; --card2:#2C251F;
+    --ink:#F4EADA; --ink2:#CBBDA9; --ink3:#94836F;
+    --line:#3B322A; --line2:#332B24;
+    --tang:#F08843; --tang-d:#F5A265; --tang-soft:#3A2718;
+    --honey:#F0BC63; --honey-soft:#3A2E18;
+    --leaf:#8CB884; --leaf-d:#A9CDA2; --leaf-soft:#243026;
+    --sea:#84B4CE; --sea-soft:#1F2C34;
+    --berry:#E3816F; --berry-soft:#3A231E;
+    --violet:#A899CE; --violet-soft:#2A2438;
+    --shadow:0 1px 1px rgba(0,0,0,.4), 0 12px 26px -18px rgba(0,0,0,.9);
+  }
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(1100px 480px at 50% -10%, var(--paper2), transparent 70%),
+    var(--paper);
+  color:var(--ink); font-family:var(--body); font-size:15px; line-height:1.55;
+  padding-bottom:calc(30px + env(safe-area-inset-bottom));
+  overflow-x:hidden;
+}
+.wrap{max-width:760px;margin:0 auto;padding:0 14px}
+h1,h2,h3{margin:0;font-family:var(--head);font-weight:400;letter-spacing:-.01em}
+p{margin:0}
+a{color:var(--sea);text-decoration:none}
+button{font-family:inherit;font-size:inherit;color:inherit;cursor:pointer;border:0;background:none}
+input,select{font-family:inherit;font-size:15px;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);padding:15px}
+.card+.card{margin-top:12px}
+.sec-title{display:flex;align-items:center;gap:8px;font-family:var(--head);font-size:18px;margin:22px 2px 10px}
+.sec-title .em{font-size:19px}
+.hint{font-size:12.5px;color:var(--ink3);line-height:1.5}
+.tag{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;padding:3px 9px;border-radius:999px;background:var(--card2);color:var(--ink2);border:1px solid var(--line2);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:9px 14px;border-radius:12px;background:var(--tang);color:#fff;font-weight:700;font-size:14px;box-shadow:0 2px 0 rgba(0,0,0,.06)}
+.btn:active{transform:translateY(1px)}
+.btn.ghost{background:var(--card2);color:var(--ink2);border:1px solid var(--line);font-weight:600}
+.btn.leaf{background:var(--leaf)} .btn.sea{background:var(--sea)} .btn.berry{background:var(--berry)}
+.btn.sm{padding:6px 11px;font-size:13px;border-radius:10px}
+.btn:disabled{opacity:.5}
+
+/* ---------- header ---------- */
+header.top{
+  position:sticky;top:0;z-index:40;background:var(--glass);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line2);
+}
+.top-in{max-width:760px;margin:0 auto;padding:9px 14px;display:flex;align-items:center;gap:9px}
+.logo{font-family:var(--head);font-size:19px;display:flex;align-items:center;gap:7px}
+.logo .paw{font-size:21px;filter:drop-shadow(0 1px 0 rgba(0,0,0,.08))}
+.top-sub{font-size:11.5px;color:var(--ink3);margin-left:2px}
+.top-right{margin-left:auto;display:flex;align-items:center;gap:6px}
+.icon-btn{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;font-size:16px;background:var(--card);border:1px solid var(--line)}
+.streak-chip{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:800;padding:5px 10px;border-radius:999px;background:var(--honey-soft);color:var(--tang-d);border:1px solid rgba(232,113,43,.25)}
+.streak-chip.cold{background:var(--card2);color:var(--ink3);border-color:var(--line)}
+
+/* ---------- profile ---------- */
+.profile{
+  position:relative;margin-top:12px;padding:14px;border-radius:22px;
+  background:
+    linear-gradient(160deg, rgba(255,255,255,.55), rgba(255,255,255,0) 55%),
+    repeating-linear-gradient(90deg, var(--card2) 0 22px, var(--card) 22px 24px);
+  border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden;
+}
+.profile::after{content:"";position:absolute;inset:auto -30px -50px auto;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,rgba(232,113,43,.10),transparent 70%)}
+.pf-top{display:flex;gap:12px;align-items:flex-start;position:relative;z-index:1}
+.ava-wrap{position:relative;flex:0 0 auto;width:78px;height:78px}
+.ava-ring{position:absolute;inset:-4px;border-radius:50%;background:conic-gradient(var(--tang) var(--xpdeg,0deg), var(--line2) 0deg);transition:background .6s ease}
+.ava-in{position:absolute;inset:0;border-radius:50%;background:var(--card);display:grid;place-items:center;overflow:hidden;border:1px solid var(--line)}
+.ava-in svg{width:100%;height:100%;display:block}
+.lv-pin{position:absolute;right:-6px;bottom:-4px;background:var(--tang);color:#fff;font-family:var(--head);font-size:12px;padding:1px 8px;border-radius:999px;border:2px solid var(--card);box-shadow:0 2px 6px rgba(0,0,0,.15)}
+.pf-id{min-width:0;flex:1}
+.pf-name-row{display:flex;align-items:center;gap:7px}
+.pf-name{font-family:var(--head);font-size:22px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pencil{font-size:13px;color:var(--ink3);border:0;background:none;padding:2px}
+.pf-meta{font-size:12.5px;color:var(--ink2);margin-top:2px;display:flex;flex-wrap:wrap;gap:3px 8px}
+.pf-meta b{color:var(--ink);font-weight:700}
+.pf-title-row{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px}
+.title-chip{font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;background:linear-gradient(135deg,var(--tang),var(--honey));color:#fff;box-shadow:0 1px 4px rgba(232,113,43,.3)}
+.island-chip{font-size:12px;padding:4px 9px;border-radius:999px;background:var(--sea-soft);color:var(--sea);font-weight:700}
+.xp-box{margin-top:12px;position:relative;z-index:1}
+.xp-line{display:flex;justify-content:space-between;font-size:12px;color:var(--ink2);margin-bottom:5px}
+.xp-line b{color:var(--tang-d);font-variant-numeric:tabular-nums}
+.xp-bar{height:12px;border-radius:999px;background:var(--line2);overflow:hidden;position:relative;border:1px solid var(--line)}
+.xp-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--tang),var(--honey));transition:width .7s cubic-bezier(.3,1.4,.5,1);position:relative}
+.xp-fill::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(255,255,255,.6),transparent);animation:shine 2.6s linear infinite}
+@keyframes shine{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+.pf-edit{margin-top:12px;display:none;gap:8px;grid-template-columns:1fr 1fr;position:relative;z-index:1}
+.pf-edit.on{display:grid}
+.fld{display:flex;flex-direction:column;gap:3px}
+.fld span{font-size:11.5px;color:var(--ink3);padding-left:2px}
+.fld input,.fld select{padding:8px 10px;border-radius:10px;border:1px solid var(--line);background:var(--card);min-width:0}
+.pf-edit .full{grid-column:1/-1}
+.pf-actions{display:flex;gap:8px;grid-column:1/-1}
+/* ---------- tabs ---------- */
+.tabs{position:sticky;top:53px;z-index:35;background:var(--glass);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2);margin-top:12px}
+.tabs-in{max-width:760px;margin:0 auto;padding:7px 10px;display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.tab{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:6px 2px;border-radius:12px;font-size:11px;font-weight:700;line-height:1.2;color:var(--ink2);background:var(--card);border:1px solid var(--line)}
+.tab .em{font-size:16px;line-height:1.1}
+.tab.on{background:var(--tang);color:#fff;border-color:var(--tang);box-shadow:0 3px 10px -4px rgba(232,113,43,.6)}
+.panel{display:none;padding-top:6px}
+.panel.on{display:block;animation:fade .28s ease}
+@keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
+
+/* ---------- quests ---------- */
+.qwrap{display:flex;align-items:center;gap:9px;font-size:13px;color:var(--ink2);margin-bottom:10px}
+.qbar{flex:1;height:8px;border-radius:999px;background:var(--line2);overflow:hidden}
+.qbar i{display:block;height:100%;width:0;background:var(--leaf);border-radius:999px;transition:width .5s}
+.quest{display:flex;align-items:center;gap:11px;padding:11px 12px;border-radius:14px;background:var(--card2);border:1px solid var(--line2);margin-bottom:8px;transition:.2s}
+.quest+.quest{margin-top:0}
+.quest .em{font-size:20px;width:26px;text-align:center}
+.quest .txt{flex:1;min-width:0}
+.quest .nm{display:block;font-weight:700;font-size:14.5px;line-height:1.35}
+.quest .sub{display:block;font-size:11.5px;color:var(--ink3);line-height:1.3}
+.quest .xp{font-size:11.5px;font-weight:800;color:var(--honey);background:var(--honey-soft);padding:2px 7px;border-radius:999px;white-space:nowrap}
+.tick{width:30px;height:30px;border-radius:50%;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;font-size:14px;color:transparent;flex:0 0 auto}
+.quest.done{background:var(--leaf-soft);border-color:rgba(84,130,79,.35)}
+.quest.done .nm{text-decoration:line-through;text-decoration-thickness:1.5px;color:var(--ink3)}
+.quest.done .tick{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.quest.done .xp{background:rgba(84,130,79,.16);color:var(--leaf-d)}
+
+/* ---------- timer ---------- */
+.timer-face{display:flex;align-items:center;justify-content:center;gap:14px;padding:8px 0 4px}
+.timer-num{font-family:var(--mono);font-size:40px;font-weight:700;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+.timer-num.run{color:var(--tang-d)}
+.poop-row{display:flex;gap:6px;margin-top:10px}
+.poop{flex:1;padding:8px 4px;border-radius:11px;border:1px solid var(--line);background:var(--card);font-size:12.5px;font-weight:700;text-align:center;color:var(--ink2)}
+.poop.on{background:var(--sea-soft);border-color:var(--sea);color:var(--sea)}
+.log-list{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.log-list li{display:flex;gap:8px;font-size:13px;color:var(--ink2);background:var(--card2);border-radius:10px;padding:7px 10px}
+.log-list .t{font-family:var(--mono);font-size:11.5px;color:var(--ink3);flex:0 0 auto}
+.empty{font-size:13px;color:var(--ink3);padding:10px 0;text-align:center}
+
+/* ---------- chart ---------- */
+.chart-box{margin-top:10px;background:var(--card2);border:1px solid var(--line2);border-radius:14px;padding:10px 8px 4px}
+.chart-box svg{width:100%;height:auto;display:block;overflow:visible}
+.w-row{display:flex;gap:8px;align-items:flex-end;margin-top:10px}
+.w-row .fld{flex:1}
+.stat-inline{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;font-size:12.5px;color:var(--ink2)}
+.stat-inline b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* ---------- recipe ---------- */
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.chip{flex:0 0 auto;padding:7px 12px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--ink2)}
+.chip.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.rcp{padding:0;overflow:hidden}
+.rcp-h{display:flex;gap:11px;align-items:center;padding:12px 13px;cursor:pointer}
+.rcp-em{font-size:26px;flex:0 0 auto;width:44px;height:44px;display:grid;place-items:center;background:var(--tang-soft);border-radius:13px}
+.rcp-t{flex:1;min-width:0}
+.rcp-t h3{font-size:16px;line-height:1.25}
+.rcp-t .tags{display:flex;gap:4px;flex-wrap:wrap;margin-top:4px}
+.rcp-b{display:none;padding:0 13px 13px;border-top:1px dashed var(--line);margin-top:2px}
+.rcp.open .rcp-b{display:block}
+.rcp-b h4{margin:12px 0 5px;font-family:var(--head);font-size:13.5px;color:var(--tang-d);font-weight:400;letter-spacing:.02em}
+.rcp-b ul,.rcp-b ol{margin:0;padding-left:18px;font-size:13.5px;color:var(--ink2)}
+.rcp-b li{margin:3px 0}
+.warnbox{margin-top:10px;font-size:12.5px;background:var(--berry-soft);color:var(--berry);border-radius:11px;padding:9px 11px;line-height:1.5}
+.storebox{margin-top:8px;font-size:12.5px;background:var(--sea-soft);color:var(--sea);border-radius:11px;padding:9px 11px;font-weight:600}
+.rcp-f{display:flex;align-items:center;gap:8px;margin-top:11px}
+.rcp-f .by{font-size:11.5px;color:var(--ink3);margin-left:auto}
+
+/* ---------- table ---------- */
+.tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border-radius:12px;border:1px solid var(--line2)}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:420px}
+th,td{padding:8px 10px;text-align:left;border-bottom:1px solid var(--line2);white-space:nowrap}
+th{background:var(--card2);font-size:11.5px;color:var(--ink3);font-weight:700;position:sticky;top:0}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:0}
+td a{font-weight:700;font-size:12px}
+.pill{display:inline-block;padding:2px 7px;border-radius:999px;font-size:11px;font-weight:800}
+.pill.g{background:var(--leaf-soft);color:var(--leaf-d)}
+.pill.y{background:var(--honey-soft);color:#A8721A}
+.pill.r{background:var(--berry-soft);color:var(--berry)}
+
+/* ---------- calc ---------- */
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.grid2 .full{grid-column:1/-1}
+.result{margin-top:11px;background:linear-gradient(150deg,var(--tang-soft),var(--honey-soft));border-radius:14px;padding:12px 13px}
+.result .big{font-family:var(--head);font-size:26px;color:var(--tang-d);line-height:1.2}
+.result .big small{font-size:13px;font-family:var(--body);color:var(--ink2)}
+.result .rows{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px;font-size:12.5px;color:var(--ink2)}
+.result .rows b{color:var(--ink);font-variant-numeric:tabular-nums}
+
+/* ---------- senior ---------- */
+.dq{padding:10px 0;border-bottom:1px dashed var(--line)}
+.dq:last-of-type{border-bottom:0}
+.dq .q{font-size:13.5px;font-weight:600;margin-bottom:6px}
+.dq .q small{display:block;font-weight:400;color:var(--ink3);font-size:11.5px}
+.opts{display:flex;gap:5px}
+.opt{flex:1;padding:7px 4px;border-radius:10px;border:1px solid var(--line);background:var(--card);font-size:12px;font-weight:700;color:var(--ink2);text-align:center}
+.opt.on{background:var(--berry-soft);border-color:var(--berry);color:var(--berry)}
+.opt.n1.on{background:var(--honey-soft);border-color:var(--honey);color:#A8721A}
+.opt.n0.on{background:var(--leaf-soft);border-color:var(--leaf);color:var(--leaf-d)}
+.scorebox{display:flex;align-items:center;gap:12px;margin-top:12px;background:var(--card2);border-radius:14px;padding:12px}
+.score-ring{width:56px;height:56px;border-radius:50%;display:grid;place-items:center;font-family:var(--head);font-size:17px;flex:0 0 auto;background:var(--card);border:3px solid var(--leaf);color:var(--ink)}
+.check{display:flex;align-items:flex-start;gap:9px;padding:8px 0;border-bottom:1px dashed var(--line2);font-size:13.5px}
+.check:last-child{border-bottom:0}
+.check input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--leaf);flex:0 0 auto}
+.check.on span{color:var(--ink3)}
+.dz{font-size:12px;color:var(--ink3);margin-top:9px}
+.guide{display:flex;flex-direction:column;gap:8px}
+.gd{border-radius:13px;background:var(--card2);padding:10px 12px;font-size:13px;color:var(--ink2)}
+.gd b{display:block;color:var(--ink);font-size:13.5px;margin-bottom:2px}
+
+/* ---------- vaccines ---------- */
+.vac{display:flex;gap:9px;align-items:flex-start;padding:9px 0;border-bottom:1px dashed var(--line2);font-size:13px}
+.vac:last-child{border-bottom:0}
+.vac .wk{flex:0 0 52px;font-family:var(--mono);font-size:11.5px;font-weight:700;color:var(--tang-d);padding-top:2px}
+.vac .nm2{flex:1;min-width:0}
+.vac .nm2 small{display:block;color:var(--ink3);font-size:11.5px}
+.vac input{width:18px;height:18px;margin:2px 0 0;accent-color:var(--leaf);flex:0 0 auto}
+.months{display:grid;grid-template-columns:repeat(6,1fr);gap:5px;margin-top:9px}
+.mth{padding:7px 0;border-radius:9px;border:1px solid var(--line);background:var(--card);font-size:11.5px;font-weight:700;color:var(--ink3);text-align:center}
+.mth.on{background:var(--leaf);border-color:var(--leaf);color:#fff}
+.mth.cur{outline:2px solid var(--honey);outline-offset:1px}
+
+/* ---------- food ---------- */
+.search{display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:13px;padding:9px 12px}
+.search input{border:0;background:none;outline:none;flex:1;min-width:0;font-size:15px}
+.food{display:flex;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line2)}
+.food:last-child{border-bottom:0}
+.food .em{font-size:19px;flex:0 0 auto;width:24px;text-align:center}
+.food .b{flex:1;min-width:0}
+.food .h{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.food .h b{font-size:13.5px}
+.food .d{font-size:12.5px;color:var(--ink2);margin-top:3px}
+.food .d em{font-style:normal;color:var(--berry);font-weight:700}
+.food .d b{color:var(--ink)}
+.safe-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.safe-row .tag{background:var(--leaf-soft);color:var(--leaf-d);border-color:rgba(84,130,79,.25)}
+.reg-out{font-family:var(--mono);font-size:14px;font-weight:700;letter-spacing:.5px;margin-top:8px;color:var(--tang-d)}
+
+/* ---------- badges ---------- */
+.bg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:10px}
+@media(min-width:520px){.bg-grid{grid-template-columns:repeat(6,1fr)}}
+.bg{aspect-ratio:1;border-radius:13px;background:var(--card2);border:1px dashed var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:4px;text-align:center;filter:grayscale(1);opacity:.45}
+.bg.on{filter:none;opacity:1;background:linear-gradient(160deg,var(--honey-soft),var(--tang-soft));border:1px solid rgba(232,113,43,.35);box-shadow:0 3px 10px -6px rgba(232,113,43,.6)}
+.bg .i{font-size:19px}
+.bg .n{font-size:9.5px;font-weight:800;color:var(--ink2);line-height:1.15}
+.bg.on .n{color:var(--tang-d)}
+
+/* ---------- toast / fx ---------- */
+#toast{position:fixed;left:50%;bottom:calc(22px + env(safe-area-inset-bottom));transform:translate(-50%,20px);z-index:90;pointer-events:none;display:flex;flex-direction:column;gap:7px;align-items:center;width:max-content;max-width:92vw}
+.toast{background:rgba(59,47,39,.95);color:#FFF8EC;padding:9px 15px;border-radius:999px;font-size:13.5px;font-weight:700;box-shadow:0 8px 22px -10px rgba(0,0,0,.6);animation:tin .3s ease,tout .35s ease 1.9s forwards;white-space:nowrap;max-width:92vw;overflow:hidden;text-overflow:ellipsis}
+.toast.xp{background:linear-gradient(135deg,var(--tang),var(--honey))}
+.toast.badge{background:linear-gradient(135deg,var(--violet),var(--tang))}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(-10px)}}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:95;overflow:hidden}
+.spark{position:absolute;font-size:18px;animation:fly 1.1s ease-out forwards}
+@keyframes fly{0%{opacity:1;transform:translate(0,0) scale(.6) rotate(0)}70%{opacity:1}100%{opacity:0;transform:translate(var(--dx),var(--dy)) scale(1.2) rotate(var(--rt))}}
+.levelup{position:fixed;inset:0;display:grid;place-items:center;z-index:96;pointer-events:none}
+.lu-card{background:linear-gradient(150deg,var(--tang),var(--honey));color:#fff;padding:18px 26px;border-radius:20px;text-align:center;box-shadow:0 18px 40px -18px rgba(0,0,0,.5);animation:lu 1.8s ease forwards}
+.lu-card .t1{font-family:var(--head);font-size:24px}
+.lu-card .t2{font-size:13px;opacity:.95;margin-top:2px}
+@keyframes lu{0%{opacity:0;transform:scale(.7)}18%{opacity:1;transform:scale(1)}78%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.05) translateY(-8px)}}
+footer{margin:26px 0 8px;text-align:center;font-size:11.5px;color:var(--ink3);line-height:1.7}
+@media(max-width:380px){.pf-name{font-size:19px}.timer-num{font-size:34px}}
+
+/* English edition tweaks */
+.logo{font-size:18px;letter-spacing:-.01em}
+.rcp-t h3{font-family:"Baloo 2","Jua",system-ui,sans-serif;font-size:16px}
+.title-chip,.lv-pin,.timer-num{font-family:"Baloo 2","Jua",system-ui,sans-serif}
+
+</style>
+</head>
+<body>
+<div id="fx"></div>
+<div id="toast"></div>
+<header class="top">
+  <div class="top-in">
+    <div class="logo"><span class="paw">🐾</span>Dog Care Quest</div>
+    <div class="top-right">
+      <span class="streak-chip cold" id="streakChip">🔥 0-day streak</span>
+      <button class="icon-btn" id="unitBtn" aria-label="Switch units" title="Units: metric / US">g·°C</button>
+      <button class="icon-btn" id="soundBtn" aria-label="Sound on or off" title="Sound">🔔</button>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <section class="profile" id="profileCard">
+    <div class="pf-top">
+      <div class="ava-wrap">
+        <div class="ava-ring" id="avaRing"></div>
+        <div class="ava-in" id="avatar"></div>
+        <span class="lv-pin" id="lvPin">Lv.1</span>
+      </div>
+      <div class="pf-id">
+        <div class="pf-name-row">
+          <span class="pf-name" id="dogName">Your dog</span>
+          <button class="pencil" id="editBtn" aria-label="Edit profile">✏️</button>
+        </div>
+        <div class="pf-meta" id="dogMeta"></div>
+        <div class="pf-title-row">
+          <span class="title-chip" id="titleChip">Rookie Human</span>
+          <span class="island-chip" id="lvChip">Lv.1 · 0 XP</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="xp-box">
+      <div class="xp-line"><span>Experience</span><span><b id="xpNow">0</b> / <span id="xpNeed">100</span> XP <span id="xpLeft" class="hint"></span></span></div>
+      <div class="xp-bar"><div class="xp-fill" id="xpFill"></div></div>
+    </div>
+
+    <div class="pf-edit" id="pfEdit">
+      <label class="fld"><span>Name</span><input id="inName" maxlength="14" placeholder="e.g. Mochi"></label>
+      <label class="fld"><span>Breed</span><input id="inBreed" maxlength="20" placeholder="e.g. Maltese"></label>
+      <label class="fld"><span>Age (years)</span><input id="inAge" type="number" min="0" max="25" step="0.5" placeholder="3"></label>
+      <label class="fld"><span id="lblWeight">Weight (kg)</span><input id="inWeight" type="number" min="1" max="180" step="0.1" placeholder="4.5"></label>
+      <label class="fld"><span>Size</span>
+        <select id="inSize">
+          <option value="small">Small (up to 22 lb / 10 kg)</option>
+          <option value="medium">Medium (22–55 lb / 10–25 kg)</option>
+          <option value="large">Large (55 lb+ / 25 kg+)</option>
+        </select>
+      </label>
+      <label class="fld"><span>Together since</span><input id="inLastWalk" type="date"></label>
+      <div class="pf-actions">
+        <button class="btn sm" id="savePf">Save</button>
+        <button class="btn ghost sm" id="cancelPf">Close</button>
+      </div>
+    </div>
+  </section>
+
+  <nav class="tabs"><div class="tabs-in" id="tabBar">
+    <button class="tab on" data-tab="today" title="Today's quests and log"><span class="em">🎯</span>Quests</button>
+    <button class="tab" data-tab="recipe" title="17 treat recipes"><span class="em">🍲</span>Treats</button>
+    <button class="tab" data-tab="food" title="Feeding amount and price per serving"><span class="em">⚖️</span>Feeding</button>
+    <button class="tab" data-tab="senior" title="Senior dog care"><span class="em">🧓</span>Senior</button>
+    <button class="tab" data-tab="vax" title="Vaccines and heartworm"><span class="em">💉</span>Shots</button>
+    <button class="tab" data-tab="safety" title="Toxic foods and microchip ID"><span class="em">🚫</span>Safety</button>
+  </div></nav>
+
+  <section class="panel on" id="tab-today">
+    <div class="sec-title"><span class="em">🎯</span>Today's quests<span class="tag" id="qDate"></span></div>
+    <div class="card">
+      <div class="qwrap">
+        <span id="qCount">0 / 5 done</span>
+        <span class="qbar"><i id="qBar"></i></span>
+      </div>
+      <div id="questList"></div>
+      <p class="hint" style="margin-top:10px">Each quest earns XP and levels your dog up. One quest a day keeps the streak alive.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">🐕</span>Walk timer &amp; potty log</div>
+    <div class="card">
+      <div class="timer-face">
+        <div class="timer-num" id="timerNum">00:00</div>
+        <button class="btn" id="timerBtn">Start walk</button>
+      </div>
+      <div class="hint" style="text-align:center">Log 10 minutes or more and the walk quest completes itself.</div>
+      <div style="margin-top:12px;font-size:13px;color:var(--ink2)">How was the potty break?</div>
+      <div class="poop-row" id="poopRow">
+        <button class="poop" data-poop="Normal">🟤 Normal</button>
+        <button class="poop" data-poop="Soft">💧 Soft</button>
+        <button class="poop" data-poop="Constipated">🪨 Hard</button>
+      </div>
+      <ul class="log-list" id="walkLog"></ul>
+    </div>
+
+    <div class="sec-title"><span class="em">📉</span>Weight log</div>
+    <div class="card">
+      <div class="w-row">
+        <label class="fld"><span id="lblWInput">Today's weight (kg)</span><input id="wInput" type="number" min="1" max="180" step="0.1" placeholder="4.6"></label>
+        <button class="btn" id="wAdd">Log</button>
+      </div>
+      <div class="chart-box"><div id="wChart"></div></div>
+      <div class="stat-inline" id="wStats"></div>
+      <ul class="log-list" id="wLog"></ul>
+    </div>
+
+    <div class="sec-title"><span class="em">🧮</span>Dog years calculator</div>
+    <div class="card">
+      <div class="grid2">
+        <label class="fld"><span>Dog's age (years)</span><input id="hAge" type="number" min="0" max="25" step="0.5" placeholder="3"></label>
+        <label class="fld"><span>Size</span>
+          <select id="hSize">
+            <option value="small">Small breed</option>
+            <option value="medium">Medium breed</option>
+            <option value="large">Large breed</option>
+          </select>
+        </label>
+      </div>
+      <div class="result">
+        <div class="big" id="hResult">Human age <span>—</span></div>
+        <div class="rows" id="hRows"></div>
+      </div>
+      <p class="hint" style="margin-top:8px">The first two years go fast, then it slows by size. An estimate, not a verdict.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">🏅</span>Badge collection</div>
+    <div class="card">
+      <div class="qwrap"><span id="badgeCount">0 / 12 collected</span><span class="qbar"><i id="badgeBar"></i></span></div>
+      <div class="bg-grid" id="badgeGrid"></div>
+      <p class="hint" style="margin-top:10px">Badges unlock on their own as records pile up. Tap one to see its condition.</p>
+    </div>
+  </section>
+  <section class="panel" id="tab-recipe">
+    <div class="sec-title"><span class="em">🍲</span>Home-cooked treat recipes<span class="tag" id="rcpCount"></span></div>
+    <div class="chips" id="rcpChips">
+      <button class="chip on" data-tag="All">All</button>
+      <button class="chip" data-tag="Senior · soft texture">Senior · soft texture</button>
+      <button class="chip" data-tag="Healing home-cooked">Healing home-cooked</button>
+      <button class="chip" data-tag="Homemade treats">Homemade treats</button>
+      <button class="chip" data-tag="Birthday &amp; special">Birthday &amp; special</button>
+    </div>
+    <div class="card" style="padding:12px 13px">
+      <div class="qwrap"><span>🍽️ Daily treat limit (10% of daily calories)</span></div>
+      <div class="stat-inline" id="treatCap"></div>
+      <p class="hint" style="margin-top:6px">Keep treats inside 10% of the day's calories. If dinner was light, treats should be lighter too.</p>
+    </div>
+    <div id="recipeList" style="margin-top:10px"></div>
+  </section>
+
+  <section class="panel" id="tab-food">
+    <div class="sec-title"><span class="em">⚖️</span>Daily feeding calculator</div>
+    <div class="card">
+      <div class="grid2">
+        <label class="fld"><span id="lblFWeight">Weight (kg)</span><input id="fWeight" type="number" min="1" max="180" step="0.1" placeholder="4.5"></label>
+        <label class="fld"><span>Life stage / activity</span>
+          <select id="fStage">
+            <option value="2.0">Puppy (2–12 months)</option>
+            <option value="1.6" selected>Adult · neutered</option>
+            <option value="1.8">Adult · intact</option>
+            <option value="2.0">Adult · very active</option>
+            <option value="1.4">Senior (7 years+)</option>
+            <option value="1.0">Weight loss</option>
+          </select>
+        </label>
+        <label class="fld"><span>Food energy (kcal/100g)</span><input id="fKcal" type="number" min="200" max="600" step="5" value="360"></label>
+        <label class="fld"><span>Meals per day</span>
+          <select id="fMeals"><option>1</option><option selected>2</option><option>3</option><option>4</option></select>
+        </label>
+      </div>
+      <div class="result">
+        <div class="big" id="fBig">Feeding — g</div>
+        <div class="rows" id="fRows"></div>
+      </div>
+      <p class="hint" style="margin-top:8px">Resting energy RER = 70 × body weight (kg)<sup>0.75</sup>, multiplied by the life-stage factor (MER). Treats (10%) are already subtracted. Weigh monthly: up 5% → feed 10% less.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">🧾</span>Cost per serving</div>
+    <div class="card">
+      <div class="grid2">
+        <label class="fld"><span>Bag price ($)</span><input id="pFoodPrice" type="number" min="0" step="0.01" placeholder="39.99"></label>
+        <label class="fld"><span>Bag size (lb)</span><input id="pFoodSize" type="number" min="0" step="0.1" placeholder="4.4"></label>
+        <label class="fld"><span>Pad price ($)</span><input id="pPadPrice" type="number" min="0" step="0.01" placeholder="24.99"></label>
+        <label class="fld"><span>Pads per pack</span><input id="pPadCount" type="number" min="0" step="1" placeholder="100"></label>
+      </div>
+      <div class="result"><div class="rows" id="pRows"></div></div>
+    </div>
+
+    <div class="sec-title"><span class="em">🛒</span>Popular food · cost comparison</div>
+    <div class="card">
+      <div class="tbl-wrap"><table id="foodTable"></table></div>
+      <p class="hint" style="margin-top:8px">Prices are typical 2026 US online prices and change constantly. <b>Search</b> opens live Amazon results for that food.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">🧻</span>Potty pad · cost comparison</div>
+    <div class="card">
+      <div class="tbl-wrap"><table id="padTable"></table></div>
+      <p class="hint" style="margin-top:8px">A cheaper pad that leaks costs more per day. Check the monthly cost for your dog's daily usage.</p>
+      <div class="grid2" style="margin-top:10px">
+        <label class="fld"><span>Pads used per day</span><input id="padDay" type="number" min="1" max="20" value="4"></label>
+        <label class="fld"><span>Cost per pad ($)</span><input id="padUnit" type="number" min="0" step="0.01" placeholder="0.25"></label>
+      </div>
+      <div class="stat-inline" id="padMonth"></div>
+    </div>
+  </section>
+  <section class="panel" id="tab-senior">
+    <div class="sec-title"><span class="em">🧠</span>Cognitive dysfunction (dementia) screening</div>
+    <div class="card">
+      <p class="hint" style="margin-bottom:6px">DISHAAL, 7 questions · think about the last 6 months.</p>
+      <div id="dqList"></div>
+      <div class="scorebox">
+        <div class="score-ring" id="dqRing">0</div>
+        <div style="flex:1;min-width:0">
+          <div style="font-weight:800;font-size:14.5px" id="dqState">Not answered yet</div>
+          <div class="hint" id="dqDesc">Answer all seven and you will get a score and a next step.</div>
+        </div>
+      </div>
+      <p class="hint" style="margin-top:8px">A screening score is not a diagnosis. At 3 or more, book a cognitive exam with your vet. A sudden change can also be pain, sight or hearing loss.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">🏠</span>Senior home &amp; joint checklist</div>
+    <div class="card">
+      <div class="qwrap"><span id="seniorCount">0 / 8 done</span><span class="qbar"><i id="seniorBar"></i></span></div>
+      <div id="seniorChecks"></div>
+    </div>
+
+    <div class="sec-title"><span class="em">📅</span>6-month checkup countdown</div>
+    <div class="card">
+      <label class="fld"><span>Date of last wellness exam</span><input id="vetDate" type="date"></label>
+      <div class="result" style="margin-top:11px">
+        <div class="big" id="vetDday">Add a date</div>
+        <div class="rows" id="vetRows"></div>
+      </div>
+      <p class="hint" style="margin-top:8px">From age 7, a blood panel, heart and joint check every 6 months is the standard. Past 10, every 3–4 months.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">🩺</span>Common senior conditions</div>
+    <div class="card">
+      <div class="guide">
+        <div class="gd"><b>🦴 Arthritis</b>Slow to rise, avoids stairs, stiffness after walks. Losing 5–10% of body weight eases pain more than most supplements; add non-slip rugs, low steps and warm bedding. Never give human painkillers — ibuprofen and acetaminophen are toxic to dogs.</div>
+        <div class="gd"><b>❤️ Heart (MMVD)</b>A dry cough at night, tiring on short walks, heavy breathing at rest. Very common in small seniors. Keep sodium low and never skip the prescribed heart medication.</div>
+        <div class="gd"><b>🫘 Kidney</b>Drinking and urinating much more can mean kidney disease or diabetes. Check creatinine, BUN and SDMA at least yearly, keep water available and feed a vet-prescribed diet if recommended.</div>
+        <div class="gd"><b>🦷 Dental disease</b>Bad breath, bleeding gums, refusing hard food. Seniors need bloodwork before anesthesia, so book early rather than late. Brush daily with dog toothpaste.</div>
+        <div class="gd"><b>👁️ Cataracts &amp; vision loss</b>Cloudy eyes, bumping into things at night. Keep furniture where it is, leave a small light on, and see a vet quickly if sight is lost suddenly.</div>
+      </div>
+    </div>
+
+    <div class="sec-title"><span class="em">🍚</span>Feeding a senior dog</div>
+    <div class="card">
+      <div class="guide">
+        <div class="gd"><b>10–20% fewer calories</b>Activity drops before appetite does. Cut the portion 10% and weigh monthly.</div>
+        <div class="gd"><b>Keep the protein, make it easy</b>Quality protein (chicken breast, salmon, egg) protects muscle. Cook it, shred it fine, serve warm.</div>
+        <div class="gd"><b>Water &amp; texture</b>Add water or wet food if your dog drinks little. Two to three smaller meals beat one big one.</div>
+        <div class="gd"><b>Avoid</b>Salty or fatty food, bones, and anything in the onion family. With kidney or heart disease, switch to a prescription diet with your vet.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="tab-vax">
+    <div class="sec-title"><span class="em">💉</span>Puppy core vaccine series (6–16 weeks)</div>
+    <div class="card">
+      <p class="hint" style="margin-bottom:4px">Maternal antibodies fade over weeks, so the series repeats every 2–4 weeks. Check each one off to earn XP.</p>
+      <div id="vaxPuppy"></div>
+    </div>
+
+    <div class="sec-title"><span class="em">📆</span>Adult boosters</div>
+    <div class="card">
+      <div id="vaxAdult"></div>
+      <p class="hint" style="margin-top:8px">DHPP and rabies are yearly; bordetella every 6–12 months. Local law, region and your vet's advice decide the details.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">🪱</span>Heartworm &amp; deworming</div>
+    <div class="card">
+      <div class="qwrap"><span id="hwCount">0 / 12 months</span><span class="qbar"><i id="hwBar"></i></span></div>
+      <div class="months" id="hwGrid"></div>
+      <div class="stat-inline" id="hwStat"></div>
+      <p class="hint" style="margin-top:8px">Heartworm is spread by mosquitoes and prevented with a monthly chew. <b>Test before you start</b> — giving prevention to an infected dog is dangerous. Deworm every 3 months.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">📘</span>Before and after a shot</div>
+    <div class="card">
+      <div class="guide">
+        <div class="gd"><b>Before</b>Healthy on the day, parasites treated, temperature normal. Skip the bath and the dog park that day.</div>
+        <div class="gd"><b>After</b>Tiredness and a light appetite for 2–3 days is normal. Facial swelling, vomiting, hives or trouble breathing needs a vet immediately.</div>
+        <div class="gd"><b>Record</b>Note the date, vaccine name and clinic — it makes the next visit and any travel paperwork far easier.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="tab-safety">
+    <div class="sec-title"><span class="em">🚫</span>Search toxic &amp; safe foods</div>
+    <div class="card">
+      <div class="search">
+        <span>🔍</span>
+        <input id="toxSearch" type="search" placeholder="Search a food (grape, chocolate, onion…)" autocomplete="off">
+        <button class="btn ghost sm" id="toxClear">Clear</button>
+      </div>
+      <div class="stat-inline"><span id="toxCount"></span></div>
+    </div>
+
+    <div class="sec-title" style="margin-top:16px"><span class="em">☠️</span>Dangerous foods</div>
+    <div class="card"><div id="toxList"></div></div>
+
+    <div class="sec-title"><span class="em">✅</span>Foods that are safe</div>
+    <div class="card">
+      <div id="safeList"></div>
+      <div class="safe-row" id="safeChips"></div>
+      <p class="hint" style="margin-top:10px">Safe still means <b>small</b>. Introduce one new food at a time, a thumbnail-sized piece, then watch for 24 hours.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">🚨</span>If your dog ate something</div>
+    <div class="card">
+      <div class="guide">
+        <div class="gd"><b>1. Note what and when</b>How much, which food, what time. Keep the wrapper or ingredient list.</div>
+        <div class="gd"><b>2. Call your vet or poison control</b>Even with no symptoms yet. Do not force vomiting on your own — it is wrong for sharp objects, oils and detergents.</div>
+        <div class="gd"><b>3. Go now if you see</b>Seizures, collapse, trouble breathing, pale gums, repeated vomiting or diarrhea, or no urine.</div>
+        <div class="gd"><b>4. Take with you</b>A photo of the vomit or stool, the amount eaten, current weight and any medications.</div>
+      </div>
+      <div class="stat-inline" style="margin-top:10px">
+        <a class="btn sea sm" href="https://www.google.com/maps/search/emergency+vet+near+me" target="_blank" rel="noopener">📍 Find an ER vet</a>
+        <a class="btn ghost sm" href="https://www.aspca.org/pet-care/animal-poison-control" target="_blank" rel="noopener">ASPCA Poison Control</a>
+      </div>
+    </div>
+
+    <div class="sec-title"><span class="em">🪪</span>Microchip ID &amp; vet emergency card</div>
+    <div class="card">
+      <div class="grid2">
+        <label class="fld"><span>Microchip type</span>
+          <select id="regType"><option value="Microchip (ISO)">Microchip (ISO 15-digit)</option><option value="Other registry">Other registry</option><option value="Not chipped">Not chipped yet</option></select>
+        </label>
+        <label class="fld"><span>Implant date</span><input id="regDate" type="date"></label>
+        <label class="fld full"><span>Microchip number</span><input id="regNo" maxlength="20" placeholder="985141000123456"></label>
+        <label class="fld full"><span>Vet clinic &amp; phone</span><input id="regVet" maxlength="60" placeholder="Happy Paws Vet · (555) 010-2030"></label>
+        <label class="fld full"><span>Allergies / medications</span><input id="regNote" maxlength="80" placeholder="Chicken allergy · Apoquel 16mg"></label>
+      </div>
+      <div class="pf-actions" style="margin-top:10px"><button class="btn sm" id="regSave">Save</button><button class="btn ghost sm" id="regCopy">Copy ID</button></div>
+      <div id="regOut"></div>
+      <p class="hint" style="margin-top:8px">Register the chip with the manufacturer's database and keep your phone number current — that is what gets your dog home.</p>
+    </div>
+
+    <div class="sec-title"><span class="em">🎁</span>Support &amp; benefits</div>
+    <div class="card">
+      <div class="guide">
+        <div class="gd"><b>💉 Low-cost rabies &amp; vaccine clinics</b>Many city animal shelters and nonprofits run low-cost vaccine and microchip clinics monthly. Search "[your city] low cost vaccine clinic".</div>
+        <div class="gd"><b>🏠 Adoption &amp; spay/neuter support</b>Shelters and charities often cover part of the adoption fee, spay/neuter or initial vet care, especially for seniors and bonded pairs.</div>
+        <div class="gd"><b>✂️ Financial help for vet bills</b>Organizations such as The Pet Fund and RedRover Relief help with emergency care; many vets also offer payment plans. Ask before the bill grows.</div>
+        <div class="gd"><b>📌 Check</b>Your municipal animal services office, the shelter you adopted from, and local breed rescues — programs and eligibility change every year.</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    🐾 <b>Dog Care Quest Log</b> · Everything is saved in this browser (localStorage) and never sent to a server.<br>
+    Health information is for reference only. Diagnosis and treatment belong to your veterinarian.
+  </footer>
+</div>
+<script>
+/* ================= data ================= */
+var RECIPES = [
+  {id:'pollock', em:'🍲', name:'Dried pollock & egg yolk broth', tags:['Healing home-cooked'], time:'25 min', kcal:'180 kcal',
+   ing:['Unsalted dried pollock 20g','1 egg yolk','Zucchini 20g','Carrot 10g','Water 300ml'],
+   steps:['Soak the pollock in warm water for 10 minutes and rinse twice.','Dice the zucchini and carrot to 3mm.','Simmer water, pollock and vegetables for 12 minutes.','Turn off the heat and stir in the egg yolk until cooked.'],
+   store:'Fridge 3 days / freezer 2 weeks (portion first)', warn:'Most dried pollock is salted — buy unsalted and add no salt. The yolk must be cooked, never raw.'},
+  {id:'chickenmash', em:'🥣', name:'Chicken breast, carrot & pumpkin mash', tags:['Senior · soft texture'], time:'20 min', kcal:'150 kcal',
+   ing:['Chicken breast 60g','Pumpkin 40g','Carrot 20g','Water or unsalted broth 100ml'],
+   steps:['Boil the chicken and shred it along the grain.','Steam the pumpkin and carrot until soft.','Mash everything together, adding water until it is a soft mash.','Cool to lukewarm before serving.'],
+   store:'Fridge 3 days / freezer 2 weeks', warn:'Texture matters for seniors — add more water for a porridge consistency if teeth are weak.'},
+  {id:'beefstew', em:'🍖', name:'Beef & sweet potato stew', tags:['Healing home-cooked'], time:'35 min', kcal:'220 kcal',
+   ing:['Lean beef 60g','Sweet potato 50g','Pumpkin 30g','Broccoli 20g','Water 250ml'],
+   steps:['Trim the fat and dice the beef.','Cube the sweet potato and pumpkin; cut broccoli into small florets.','Simmer beef in water for 15 minutes.','Add the vegetables and cook 10 more minutes, then mash lightly.'],
+   store:'Fridge 3 days / freezer 2 weeks', warn:'No onion, garlic or salt — ever. Fatty cuts can trigger pancreatitis.'},
+  {id:'salmonoat', em:'🐟', name:'Salmon, broccoli & oat bowl', tags:['Healing home-cooked'], time:'30 min', kcal:'230 kcal',
+   ing:['Salmon 60g','Rolled oats 20g','Broccoli 30g','Carrot 15g','Water 200ml'],
+   steps:['Soak the oats in water for 20 minutes.','Check the salmon for bones and chop it finely.','Simmer the oats until creamy, then add salmon and vegetables for 8 minutes.','Cool before serving.'],
+   store:'Fridge 2 days / freezer 2 weeks (fish keeps shorter)', warn:'Always cook fish. Raw fish fed long-term can cause thiamine deficiency.'},
+  {id:'codpumpkin', em:'🎃', name:'Cod & pumpkin hydration bowl', tags:['Senior · soft texture'], time:'20 min', kcal:'140 kcal',
+   ing:['Cod 50g','Pumpkin 50g','Zucchini 20g','Water 200ml'],
+   steps:['Steam the cod and check every bone is gone.','Steam and mash the pumpkin and zucchini.','Mix and loosen with water to a thick porridge.','Ideal for dogs that drink too little.'],
+   store:'Fridge 2 days / freezer 2 weeks', warn:'White fish must be cooked and deboned. Ask your vet first if your dog has kidney disease.'},
+  {id:'duckstew', em:'🦆', name:'Duck breast & sweet potato bowl', tags:['Healing home-cooked'], time:'35 min', kcal:'210 kcal',
+   ing:['Duck breast 60g','Sweet potato 50g','Bok choy 20g','Water 250ml'],
+   steps:['Remove the skin and dice the duck.','Boil and mash the sweet potato.','Simmer duck in water for 15 minutes, add bok choy for 3 more.','Fold in the sweet potato and cool.'],
+   store:'Fridge 3 days / freezer 2 weeks', warn:'Duck is fatty — remove the skin. Duck allergy exists; start with a small amount.'},
+  {id:'pumpkinball', em:'🧆', name:'Pumpkin & chicken meatballs', tags:['Homemade treats'], time:'30 min', kcal:'15 kcal each',
+   ing:['Chicken breast 100g','Pumpkin 60g','Half an egg','Oat flour 1 tbsp'],
+   steps:['Steam and finely chop the chicken and pumpkin.','Mix with egg and oat flour into a dough.','Roll into bite-sized balls.','Bake at 180°C for 15 minutes.'],
+   store:'Fridge 3 days / freezer 2 weeks', warn:'Match the size to your dog\'s mouth. Treats stay under 10% of daily calories.'},
+  {id:'sweetpotatodry', em:'🍠', name:'Sweet potato jerky', tags:['Homemade treats'], time:'90 min', kcal:'20 kcal each',
+   ing:['2 sweet potatoes'],
+   steps:['Peel and slice into 5mm strips.','Steam for 10 minutes.','Dry in a dehydrator or oven at 70°C for 1 hour.','Done when chewy, not brittle.'],
+   store:'Fridge 5 days / freezer 1 month', warn:'Chewy strips are a choking risk — cut small and supervise while your dog eats.'},
+  {id:'bananacookie', em:'🍪', name:'Banana yogurt cookies', tags:['Homemade treats'], time:'35 min', kcal:'25 kcal each',
+   ing:['1 banana','Plain yogurt 2 tbsp','Oat flour 4 tbsp','1 egg'],
+   steps:['Mash the banana.','Mix in yogurt, egg and oat flour.','Drop small spoonfuls onto a lined tray.','Bake at 170°C for 20 minutes until golden.'],
+   store:'Fridge 4 days / freezer 3 weeks', warn:'Plain, unsweetened yogurt only. Go easy if your dog is lactose sensitive.'},
+  {id:'applemuffin', em:'🧁', name:'Apple & carrot muffins', tags:['Homemade treats'], time:'40 min', kcal:'45 kcal each',
+   ing:['Half an apple (seeds removed)','Carrot 30g','Oat flour 6 tbsp','1 egg','Plain yogurt 2 tbsp'],
+   steps:['Finely chop the apple and carrot.','Mix everything into a batter.','Fill muffin cups 70% full.','Bake at 170°C for 22 minutes.'],
+   store:'Fridge 4 days / freezer 3 weeks', warn:'Remove every seed and the core — apple seeds contain cyanide compounds. No sugar or honey.'},
+  {id:'salmontreat', em:'🐠', name:'Salmon & mackerel treats', tags:['Homemade treats'], time:'50 min', kcal:'18 kcal each',
+   ing:['Salmon 100g','Mackerel 50g','Oat flour 2 tbsp','1 egg'],
+   steps:['Cook the fish, remove all bones and flake it.','Mix with egg and oat flour.','Spread thin and cut into 2cm strips.','Dry at 150°C for 30 minutes.'],
+   store:'Fridge 3 days / freezer 3 weeks', warn:'One bone left is one too many. Rich in omega-3 — 2–3 pieces a day at most.'},
+  {id:'yolkstick', em:'🥚', name:'Egg yolk sticks', tags:['Homemade treats'], time:'25 min', kcal:'12 kcal each',
+   ing:['2 hard-boiled egg yolks','Chicken breast 40g','Rice flour 1 tbsp'],
+   steps:['Mash the yolks with cooked chicken breast.','Mix in rice flour until firm.','Shape into sticks.','Bake at 160°C for 12 minutes.'],
+   store:'Fridge 3 days / freezer 2 weeks', warn:'Yolks are calorie-dense: one a day for small dogs. Introduce egg white in small amounts.'},
+  {id:'pumpkincheese', em:'🧇', name:'Pumpkin & cheese cookies', tags:['Homemade treats'], time:'35 min', kcal:'28 kcal each',
+   ing:['Pumpkin 80g','Low-sodium mozzarella 20g','Oat flour 3 tbsp','1 egg'],
+   steps:['Steam and mash the pumpkin.','Grate in the cheese and mix with the rest.','Roll thin and cut shapes.','Bake at 170°C for 18 minutes.'],
+   store:'Fridge 4 days / freezer 2 weeks', warn:'Cheese brings lactose and salt — small amounts only. Skip it if your dog is lactose intolerant.'},
+  {id:'steak', em:'🥩', name:'Mini beef steak (birthday plate)', tags:['Birthday & special'], time:'20 min', kcal:'250 kcal',
+   ing:['Beef sirloin 80g','Zucchini 20g','2 cherry tomatoes (seeded)','2 drops olive oil'],
+   steps:['Cut the beef 1cm thick and rest at room temperature for 10 minutes.','Sear in a pan with two drops of olive oil, cooked through.','Grill the zucchini alongside.','Cut into bite-sized pieces to serve.'],
+   store:'Serve at once / fridge 1 day', warn:'No raw meat, no oil, salt or pepper. A birthday plate, not a daily meal.'},
+  {id:'pudding', em:'🍮', name:'Lactose-free milk pudding', tags:['Birthday & special','Senior · soft texture'], time:'20 min', kcal:'90 kcal',
+   ing:['Lactose-free milk 150ml','One third of a banana','A pinch of agar or gelatin'],
+   steps:['Warm the lactose-free milk gently.','Dissolve the agar in it.','Stir in mashed banana.','Pour into a mould and chill for 2 hours.'],
+   store:'Fridge 2 days', warn:'Not for dogs with milk protein allergy. No sugar, and never honey (botulism risk).'},
+  {id:'cake', em:'🎂', name:'Dog birthday cake', tags:['Birthday & special'], time:'60 min', kcal:'180 kcal per slice',
+   ing:['Chicken breast 100g','Pumpkin 100g','Oat flour 4 tbsp','1 egg','Plain yogurt 3 tbsp','3 blueberries'],
+   steps:['Boil and shred the chicken; steam and mash the pumpkin.','Mix with egg and oat flour.','Bake at 170°C for 25 minutes and cool.','Frost with yogurt and top with blueberries.'],
+   store:'Fridge 2 days / freeze 2 weeks', warn:'No candles or decorations within reach. Never use human frosting, cream or sugar.'},
+  {id:'tofuball', em:'🥟', name:'Tofu & chicken dumplings', tags:['Homemade treats'], time:'30 min', kcal:'20 kcal each',
+   ing:['Tofu 50g','Chicken breast 80g','Carrot 15g','1 egg'],
+   steps:['Press the water out of the tofu and mash it.','Finely chop the chicken and carrot.','Mix with egg and shape into balls.','Steam for 12 minutes.'],
+   store:'Fridge 3 days / freezer 2 weeks', warn:'Low-fat and high-protein — good for weight control. Tofu in small amounts only.'},
+  {id:'broccolisoup', em:'🥦', name:'Broccoli & potato soup', tags:['Senior · soft texture','Healing home-cooked'], time:'30 min', kcal:'160 kcal',
+   ing:['Broccoli 40g','Potato 40g','Chicken breast 40g','Water 250ml'],
+   steps:['Peel and boil the potato.','Blanch the broccoli florets.','Boil and shred the chicken.','Blend everything smooth and serve lukewarm.'],
+   store:'Fridge 3 days / freezer 2 weeks', warn:'Cut away potato sprouts and any green skin (solanine). Serve soups lukewarm, never hot.'}
+];
+
+var FOODIS = [
+  {b:'Royal Canin Small Adult', g:1814, p:38.99, k:3900},
+  {b:'Hill\'s Science Diet Adult Small Paws', g:1814, p:39.99, k:3800},
+  {b:'Orijen Original', g:1814, p:44.99, k:4100},
+  {b:'Acana Wild Prairie', g:1814, p:41.99, k:4000},
+  {b:'Purina Pro Plan Adult Sensitive Skin', g:1814, p:34.99, k:3800},
+  {b:'Blue Buffalo Life Protection', g:1361, p:29.99, k:3700},
+  {b:'Wellness Complete Health', g:1814, p:36.99, k:3800},
+  {b:'Taste of the Wild High Prairie', g:1814, p:32.99, k:3700},
+  {b:'Merrick Real Texas Beef', g:1814, p:37.99, k:3900},
+  {b:'Stella & Chewy\'s Raw Coated', g:1361, p:42.99, k:4200},
+  {b:'Instinct Raw Boost', g:1814, p:45.99, k:4100},
+  {b:'Fromm Four-Star Nutritionals', g:1814, p:40.99, k:3900},
+  {b:'Farmina N&D Pumpkin', g:1814, p:46.99, k:4000},
+  {b:'Iams ProActive Health Adult', g:1361, p:21.99, k:3600}
+];
+
+var PADS = [
+  {b:'Amazon Basics Pet Pad', n:100, p:22.99},
+  {b:'Frisco Ultra Comfort', n:100, p:24.99},
+  {b:'Glad for Pets Training Pads', n:100, p:27.99},
+  {b:'Simple Solution Premium', n:100, p:29.99},
+  {b:'Hartz Home Protection', n:100, p:21.99},
+  {b:'OUT! Super Absorbency', n:100, p:26.49},
+  {b:'Wee-Wee Super Absorbent', n:50, p:17.99},
+  {b:'Pet Parents Washable (3-pack)', n:3, p:39.99},
+  {b:'All-Absorb Ultra', n:100, p:23.99},
+  {b:'Kirkland Signature (bulk)', n:100, p:20.99}
+];
+
+var TOXICS = [
+  {n:'Grapes & raisins', em:'🍇', lv:'Severe', alt:'grape raisin sultana', sym:'Vomiting, lethargy, acute kidney failure within 6–12 hours', act:'Any amount warrants an immediate vet visit. Raisin bread and trail mix count too.'},
+  {n:'Chocolate', em:'🍫', lv:'Severe', alt:'chocolate cocoa', sym:'Vomiting, diarrhea, racing heart, tremors, seizures', act:'The darker the chocolate, the worse it is. Call your vet or poison control now.'},
+  {n:'Onions', em:'🧅', lv:'Severe', alt:'onion', sym:'Hemolytic anemia, pale gums, bloody urine, weakness', act:'Onion powder and broth count. Symptoms can appear 2–3 days later — go now.'},
+  {n:'Garlic', em:'🧄', lv:'High', alt:'garlic', sym:'Anemia, vomiting, labored breathing', act:'Same family as onion, and powder is more concentrated.'},
+  {n:'Leeks, chives & scallions', em:'🌱', lv:'High', alt:'leek chive scallion', sym:'Anemia, vomiting, diarrhea', act:'Anything cooked with them — soups, stews, dumplings — is out.'},
+  {n:'Xylitol', em:'🍬', lv:'Severe', alt:'xylitol sweetener sugar free', sym:'Low blood sugar (wobbling, seizures), liver failure, within 30 minutes', act:'Sugar-free gum, candy, mouthwash, some peanut butter. This is an ER trip.'},
+  {n:'Macadamia nuts', em:'🥜', lv:'High', alt:'macadamia nut', sym:'Hind leg weakness, tremors, vomiting (usually recovers in 12–48 hours)', act:'Call your vet with the amount eaten.'},
+  {n:'Avocado', em:'🥑', lv:'High', alt:'avocado', sym:'Vomiting, diarrhea; the pit, skin and leaves are worse', act:'A little flesh is usually fine. The pit and skin are not.'},
+  {n:'Alcohol', em:'🍺', lv:'Severe', alt:'alcohol beer wine', sym:'Wobbling, vomiting, low body temperature, slow breathing, coma', act:'Beer, wine, fermented dough and mouthwash. Emergency.'},
+  {n:'Caffeine', em:'☕', lv:'High', alt:'caffeine coffee tea', sym:'Racing heart, tremors, restlessness, seizures', act:'Coffee, tea, energy drinks, dark chocolate, some painkillers.'},
+  {n:'Cooked bones (chicken)', em:'🍗', lv:'Severe', alt:'bone chicken bone', sym:'Punctures, choking, vomiting, abdominal pain', act:'They splinter even when they feel soft. Go in even without symptoms; never induce vomiting.'},
+  {n:'Pork & steak bones', em:'🦴', lv:'Severe', alt:'bone pork rib', sym:'Stomach damage, constipation, blockage', act:'Large bones splinter too. Immediate vet visit.'},
+  {n:'Milk & ice cream', em:'🥛', lv:'Caution', alt:'milk lactose dairy ice cream', sym:'Diarrhea and gas from lactose intolerance', act:'Lactose-free products are a safer swap.'},
+  {n:'Salt & salty food', em:'🧂', lv:'High', alt:'salt sodium', sym:'Excessive thirst, vomiting, tremors (sodium poisoning)', act:'Human meals, deli meat, chips and broth are all too salty.'},
+  {n:'Sugar, candy & cake', em:'🍰', lv:'Caution', alt:'sugar candy cake sweet', sym:'Obesity, dental disease, diarrhea; chocolate or xylitol content is worse', act:'No human desserts. Read labels for xylitol.'},
+  {n:'Potato sprouts & green potatoes', em:'🥔', lv:'High', alt:'potato sprout solanine', sym:'Solanine poisoning: vomiting, diarrhea, neurological signs', act:'Cut away sprouts and green patches; be careful with boiled potato too.'},
+  {n:'Tomato leaves & vines', em:'🍅', lv:'Caution', alt:'tomato leaf vine', sym:'Vomiting, lethargy (tomatine)', act:'Ripe fruit is fine; vines, leaves and unripe fruit are not.'},
+  {n:'Apple, pear & peach seeds', em:'🍎', lv:'High', alt:'apple seed peach pit cyanide', sym:'Cyanide poisoning: breathing trouble, seizures', act:'The flesh is good, the seeds and core must go.'},
+  {n:'Walnuts & nutmeg', em:'🌰', lv:'High', alt:'walnut nutmeg', sym:'Walnuts: vomiting and nerve signs; nutmeg: hallucinations and seizures', act:'Skip all nuts — choking risk as well as toxicity.'},
+  {n:'Yeast & bread dough', em:'🍞', lv:'High', alt:'yeast dough bread', sym:'Dough expands in the stomach, alcohol poisoning, blockage', act:'Unbaked dough is worse than baked bread. Emergency.'},
+  {n:'Wild mushrooms', em:'🍄', lv:'Severe', alt:'mushroom', sym:'Vomiting, diarrhea, liver damage, seizures', act:'Photograph what was eaten and go to the vet.'},
+  {n:'Squid & octopus', em:'🦑', lv:'Caution', alt:'squid octopus', sym:'Indigestion, vomiting, blockage from chewy texture', act:'Hard to digest even when cut small — best skipped.'},
+  {n:'Raw fish', em:'🐟', lv:'Caution', alt:'raw fish sushi', sym:'Thiamine deficiency with long-term feeding', act:'Cook it and remove every bone.'},
+  {n:'Fried & fatty food', em:'🍟', lv:'High', alt:'fried fat bacon sausage', sym:'Pancreatitis: vomiting, abdominal pain, hunched posture', act:'Pancreatitis often needs hospitalization.'},
+  {n:'Artificial sweeteners', em:'🧪', lv:'Caution', alt:'aspartame sweetener', sym:'Usually harmless in tiny amounts; avoid repeated exposure', act:'Check sugar-free drinks and gum for xylitol first.'},
+  {n:'Energy drinks', em:'🥤', lv:'High', alt:'energy drink soda', sym:'Caffeine and sugar load: racing heart, restlessness', act:'Not even a sip.'},
+  {n:'Garlic bread & onion rings', em:'🧄', lv:'High', alt:'garlic bread onion ring', sym:'Onion and garlic powder cause anemia', act:'Read the label on any human snack.'},
+  {n:'Sugar-free gum', em:'🍬', lv:'Severe', alt:'sugar free gum xylitol', sym:'Xylitol poisoning: low blood sugar, liver failure', act:'Keep gum out of bags and pockets your dog can reach.'}
+];
+
+var SAFES = [
+  {n:'Chicken breast', note:'Boiled, skin and fat removed, shredded'},
+  {n:'Lean beef', note:'Cooked through, no salt'},
+  {n:'Salmon', note:'Cooked and deboned, 2–3 times a week'},
+  {n:'Sweet potato', note:'Boiled or steamed, peeled'},
+  {n:'Pumpkin', note:'Steamed and mashed — easy on the stomach'},
+  {n:'Carrot', note:'Cooked is easier to digest; raw only in small pieces'},
+  {n:'Broccoli', note:'Florets only, blanched, small amounts'},
+  {n:'Cucumber', note:'Hydrating, sliced thin'},
+  {n:'Apple', note:'Seeds and core removed'},
+  {n:'Banana', note:'Small amounts; skip during diarrhea'},
+  {n:'Blueberries', note:'Cut in half, a few at a time'},
+  {n:'Watermelon', note:'Seeded, in moderation'},
+  {n:'Egg', note:'Fully cooked; start with yolk'},
+  {n:'Plain yogurt', note:'Unsweetened, check for lactose tolerance'},
+  {n:'Rolled oats', note:'Cooked soft'},
+  {n:'White rice', note:'Small amounts for an upset stomach'},
+  {n:'Tofu', note:'Drained, small amounts'},
+  {n:'Low-sodium cheese', note:'Mozzarella, tiny amounts'},
+  {n:'Pear', note:'Seeded and cooked'},
+  {n:'Cooked potato', note:'No sprouts or green parts, peeled'},
+  {n:'Green peas', note:'Cooked and mashed'},
+  {n:'Spinach', note:'Blanched, small amounts (oxalates)'},
+  {n:'Green beans', note:'Plain, cooked, cut small'}
+];
+
+var VAX_PUPPY = [
+  {id:'v1', wk:'6 wk', nm:'DHPP #1', note:'Distemper, hepatitis, parvo, parainfluenza'},
+  {id:'v2', wk:'8 wk', nm:'DHPP #2 + coronavirus #1', note:'Repeat every 2–4 weeks'},
+  {id:'v3', wk:'10 wk', nm:'DHPP #3 + coronavirus #2', note:'Socialization can start in safe spaces'},
+  {id:'v4', wk:'12 wk', nm:'DHPP #4 + bordetella #1', note:'Kennel cough protection'},
+  {id:'v5', wk:'14 wk', nm:'DHPP #5 + canine influenza', note:'Optional by region and clinic'},
+  {id:'v6', wk:'16 wk', nm:'Rabies + bordetella #2', note:'Rabies from 12 weeks; required for licensing'},
+  {id:'v7', wk:'6 mo', nm:'Extra DHPP', note:'Some vets repeat after a titer check'},
+  {id:'v8', wk:'1 yr', nm:'DHPP booster + rabies', note:'First booster at one year, then yearly'}
+];
+var VAX_ADULT = [
+  {id:'a1', wk:'Yearly', nm:'DHPP (distemper combo)', note:'Yearly, adjustable with titers'},
+  {id:'a2', wk:'Yearly', nm:'Rabies', note:'Legally required in most places'},
+  {id:'a3', wk:'6–12 mo', nm:'Bordetella', note:'Every 6 months for daycare or grooming'},
+  {id:'a4', wk:'3 mo', nm:'Deworming', note:'Roundworms and hookworms'},
+  {id:'a5', wk:'Monthly', nm:'Heartworm prevention', note:'Test first, then monthly year-round'}
+];
+var SENIOR_CHECKS = [
+  {id:'s1', t:'Non-slip rugs or runners laid down', d:'The cheapest joint relief there is'},
+  {id:'s2', t:'Raised food and water bowls', d:'Eases neck and back strain, 2–4 in higher'},
+  {id:'s3', t:'Steps or a ramp to the sofa and bed', d:'Less jumping up and down'},
+  {id:'s4', t:'Shorter, more frequent walks', d:'Three to four 10–15 minute walks'},
+  {id:'s5', t:'Warm, padded bed away from drafts', d:'Joint pain eases with warmth'},
+  {id:'s6', t:'A night light left on', d:'Less anxiety as sight fades'},
+  {id:'s7', t:'Paw fur and nails trimmed', d:'Better grip on smooth floors'},
+  {id:'s8', t:'6-month checkup booked', d:'Blood panel, heart and joints'}
+];
+var DISHAAL = [
+  {id:'d', q:'Does your dog get lost or bump into walls and furniture?', s:'Disorientation'},
+  {id:'i', q:'Does your dog fail to recognize family or familiar people?', s:'Interaction'},
+  {id:'s', q:'Does your dog pace or bark at night instead of sleeping?', s:'Sleep'},
+  {id:'h', q:'Any accidents indoors, or forgetting where to go?', s:'House soiling'},
+  {id:'a', q:'Less interest in walks and play, less activity overall?', s:'Activity'},
+  {id:'a2', q:'Anxious when left alone, following you everywhere?', s:'Anxiety'},
+  {id:'l', q:'Harder to learn new things or repeat old cues?', s:'Learning'}
+];
+var BADGES = [
+  {id:'firstWalk', i:'🐾', n:'First walk', c:'Log one walk'},
+  {id:'streak3', i:'🔥', n:'3-day streak', c:'Complete quests 3 days in a row'},
+  {id:'streak7', i:'📅', n:'7-day streak', c:'Complete quests 7 days in a row'},
+  {id:'firstRecipe', i:'🍲', n:'First treat', c:'Cook one recipe'},
+  {id:'chef5', i:'👩‍🍳', n:'Treat chef', c:'Cook 5 different recipes'},
+  {id:'chef10', i:'🏆', n:'Recipe master', c:'Cook 10 different recipes'},
+  {id:'seniorCheck', i:'🧓', n:'Senior guardian', c:'Finish all 8 senior checks'},
+  {id:'vaccineMaster', i:'💉', n:'Vaccine master', c:'Complete the 8-step puppy series'},
+  {id:'weight5', i:'⚖️', n:'Weight keeper', c:'Log weight 5 times'},
+  {id:'walk10', i:'🚶', n:'Walk pro', c:'Log 10 walks'},
+  {id:'registered', i:'🪪', n:'Chipped & safe', c:'Save a microchip number'},
+  {id:'level5', i:'👑', n:'Honor guardian', c:'Reach level 5'}
+];
+var QUESTS = [
+  {id:'meal', em:'🍚', nm:'Feed a meal', sub:'Serve food at the usual time', xp:15},
+  {id:'walk', em:'🐕', nm:'Walk the dog', sub:'10 minutes or more (timer linked)', xp:20},
+  {id:'teeth', em:'🪥', nm:'Brush teeth', sub:'Brush or a dental chew', xp:10},
+  {id:'water', em:'💧', nm:'Fresh water', sub:'Rinse and refill the bowl', xp:5},
+  {id:'cook', em:'🍲', nm:'Cook a treat', sub:'One recipe (+30 XP extra)', xp:30}
+];
+var TITLES = [
+  {lv:1, nm:'Rookie Human'},
+  {lv:3, nm:'Walk Buddy'},
+  {lv:5, nm:'Chef Human'},
+  {lv:7, nm:'Senior Guardian'},
+  {lv:9, nm:'Honor Guardian'}
+];
+
+/* ================= state ================= */
+var KEY = 'dcen_v1';
+
+function pad2(n){ return (n < 10 ? '0' : '') + n; }
+function todayStr(){
+  var d = new Date();
+  return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+}
+function yesterdayStr(){
+  var d = new Date(); d.setDate(d.getDate() - 1);
+  return d.getFullYear() + '-' + pad2(d.getMonth() + 1) + '-' + pad2(d.getDate());
+}
+function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]; }); }
+
+function defaults(){
+  return {
+    profile: {name:'Mochi', breed:'Maltese', age:3, weight:4.5, size:'small', since:''},
+    xp: 0, streak: 0, streakBest: 0, lastDay: '',
+    quests: {}, walks: [], weights: [], poop: [],
+    recipes: {}, badges: {}, senior: {}, vax: {}, hw: {}, dq: {},
+    reg: {type:'Microchip (ISO)', no:'', date:'', vet:'', note:''},
+    vetDate: '', mute: false, us: false, tab: 'today'
+  };
+}
+function loadState(){
+  var raw = null;
+  try { raw = localStorage.getItem(KEY); } catch (e) { raw = null; }
+  var base = defaults();
+  if (!raw) return base;
+  var o = null;
+  try { o = JSON.parse(raw); } catch (e) { o = null; }
+  if (!o || typeof o !== 'object') return base;
+  for (var k in base){ if (typeof o[k] === 'undefined') o[k] = base[k]; }
+  for (var p in base.profile){ if (typeof o.profile[p] === 'undefined') o.profile[p] = base.profile[p]; }
+  for (var r in base.reg){ if (typeof o.reg[r] === 'undefined') o.reg[r] = base.reg[r]; }
+  return o;
+}
+var S = loadState();
+function save(){ try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+
+/* ================= units ================= */
+function kg2lb(kg){ return Math.round(kg * 2.20462 * 10) / 10; }
+function lb2kg(lb){ return Math.round(lb / 2.20462 * 100) / 100; }
+function dispW(kg){ return S.us ? kg2lb(kg) : Math.round(kg * 10) / 10; }
+function readW(v){ return S.us ? lb2kg(v) : Math.round(v * 10) / 10; }
+function wUnit(){ return S.us ? 'lb' : 'kg'; }
+function convText(html){
+  if (!S.us) return html;
+  html = html.replace(/(\d+(?:\.\d+)?)kg/g, function(m, a){ return (Math.round(a * 2.20462 * 10) / 10) + 'lb'; });
+  html = html.replace(/(\d+(?:\.\d+)?)ml/g, function(m, a){ return (Math.round(a * 0.033814 * 10) / 10) + ' fl oz'; });
+  html = html.replace(/(\d+(?:\.\d+)?)g\b/g, function(m, a){ return (Math.round(a * 0.035274 * 100) / 100) + ' oz'; });
+  html = html.replace(/(\d+)°C/g, function(m, a){ var f = a * 9 / 5 + 32; return (f >= 100 ? Math.round(f / 5) * 5 : Math.round(f)) + '°F'; });
+  html = html.replace(/(\d+(?:\.\d+)?)cm/g, function(m, a){ return Math.round(a / 2.54 * 10) / 10 + ' in'; });
+  return html;
+}
+
+/* ================= sound ================= */
+var actx = null;
+function audio(){
+  if (!actx){
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (AC) actx = new AC();
+  }
+  return actx;
+}
+function tone(freq, start, dur, gain, type){
+  var a = audio(); if (!a) return;
+  var o = a.createOscillator(), g = a.createGain();
+  o.type = type || 'triangle';
+  o.frequency.value = freq;
+  var t = a.currentTime + start;
+  g.gain.setValueAtTime(0.0001, t);
+  g.gain.exponentialRampToValueAtTime(gain || 0.09, t + 0.02);
+  g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+  o.connect(g); g.connect(a.destination);
+  o.start(t); o.stop(t + dur + 0.02);
+}
+function sfx(kind){
+  if (S.mute) return;
+  if (kind === 'quest'){ tone(660, 0, .12, .09); tone(880, .09, .14, .08); }
+  else if (kind === 'xp'){ tone(740, 0, .10, .06); }
+  else if (kind === 'badge'){ tone(659, 0, .12, .08); tone(830, .10, .12, .08); tone(988, .20, .18, .08); }
+  else if (kind === 'level'){ tone(523, 0, .14, .09); tone(659, .12, .14, .09); tone(784, .24, .14, .09); tone(1046, .36, .30, .09); }
+  else if (kind === 'walk'){ tone(520, 0, .10, .07); tone(680, .10, .12, .07); }
+  else { tone(300, 0, .12, .06); }
+}
+
+/* ================= toast · fx ================= */
+function toast(msg, cls){
+  var box = document.getElementById('toast');
+  var el = document.createElement('div');
+  el.className = 'toast ' + (cls || '');
+  el.textContent = msg;
+  box.appendChild(el);
+  setTimeout(function(){ if (el.parentNode) el.parentNode.removeChild(el); }, 2400);
+}
+function sparks(el, emoji, count){
+  if (!el) return;
+  var r = el.getBoundingClientRect();
+  var fx = document.getElementById('fx');
+  var n = count || 8;
+  for (var i = 0; i < n; i++){
+    var s = document.createElement('span');
+    s.className = 'spark';
+    s.textContent = emoji || '✨';
+    s.style.left = (r.left + r.width / 2) + 'px';
+    s.style.top = (r.top + r.height / 2) + 'px';
+    s.style.setProperty('--dx', (Math.random() * 160 - 80).toFixed(0) + 'px');
+    s.style.setProperty('--dy', (-40 - Math.random() * 90).toFixed(0) + 'px');
+    s.style.setProperty('--rt', (Math.random() * 90 - 45).toFixed(0) + 'deg');
+    fx.appendChild(s);
+    (function(node){ setTimeout(function(){ if (node.parentNode) node.parentNode.removeChild(node); }, 1200); })(s);
+  }
+}
+function levelUpFx(lv, title){
+  var box = document.createElement('div');
+  box.className = 'levelup';
+  box.innerHTML = '<div class="lu-card"><div class="t1">Level up! Lv.' + lv + '</div><div class="t2">Now a ' + title + ' 🎉</div></div>';
+  document.body.appendChild(box);
+  setTimeout(function(){ if (box.parentNode) box.parentNode.removeChild(box); }, 1900);
+}
+
+/* ================= xp · level ================= */
+function levelInfo(xp){
+  var lv = 1, need = 100, rest = xp;
+  while (rest >= need && lv < 99){ rest -= need; lv++; need = 100 + (lv - 1) * 50; }
+  return {lv:lv, cur:rest, need:need};
+}
+function titleFor(lv){
+  var nm = TITLES[0].nm;
+  for (var i = 0; i < TITLES.length; i++){ if (lv >= TITLES[i].lv) nm = TITLES[i].nm; }
+  return nm;
+}
+function levelGuard(){
+  var lv = levelInfo(S.xp).lv;
+  if (typeof S._lv === 'undefined'){ S._lv = lv; save(); return; }
+  if (lv > S._lv){ S._lv = lv; save(); sfx('level'); levelUpFx(lv, titleFor(lv)); }
+  else if (lv < S._lv){ S._lv = lv; save(); }
+}
+function trackQuestDay(){
+  var t = todayStr();
+  if (S.lastDay === t) return false;
+  if (S.lastDay === yesterdayStr()) S.streak = (S.streak || 0) + 1;
+  else S.streak = 1;
+  if (S.streak > (S.streakBest || 0)) S.streakBest = S.streak;
+  S.lastDay = t;
+  return true;
+}
+
+/* ================= profile ================= */
+function avatarSvg(lv){
+  var bandana = lv >= 2 ? '<path d="M26 76 q24 16 48 0 l-7 15 q-17 8 -34 0z" fill="#E8712B"/><circle cx="50" cy="88" r="2.6" fill="#FCE7D4"/>' : '';
+  var hat = lv >= 5 ? '<g stroke="#E6D5BC" stroke-width="1.4" fill="#FFFDF8"><ellipse cx="50" cy="20" rx="17" ry="10"/><path d="M33 20 h34 v9 h-34z"/></g>' : '';
+  var crown = lv >= 9 ? '<path d="M37 14 l6 8 7-9 7 9 6-8 1 12 -28 0z" fill="#EFAF43" stroke="#C98A1E" stroke-width="1.2"/>' : '';
+  return '<svg viewBox="0 0 100 100" role="img" aria-label="Dog avatar">'
+    + '<ellipse cx="24" cy="42" rx="12" ry="17" fill="#D9A970" transform="rotate(-18 24 42)"/>'
+    + '<ellipse cx="76" cy="42" rx="12" ry="17" fill="#D9A970" transform="rotate(18 76 42)"/>'
+    + '<circle cx="50" cy="55" r="29" fill="#F1CF9F"/>'
+    + '<ellipse cx="50" cy="68" rx="17" ry="12" fill="#FFF6E9"/>'
+    + '<circle cx="39" cy="50" r="4.2" fill="#3B2F27"/><circle cx="61" cy="50" r="4.2" fill="#3B2F27"/>'
+    + '<circle cx="40.4" cy="48.4" r="1.4" fill="#fff"/><circle cx="62.4" cy="48.4" r="1.4" fill="#fff"/>'
+    + '<ellipse cx="50" cy="63" rx="5.2" ry="3.6" fill="#3B2F27"/>'
+    + '<path d="M50 66 q-5 6 -9 2 M50 66 q5 6 9 2" stroke="#3B2F27" stroke-width="1.7" fill="none" stroke-linecap="round"/>'
+    + '<path d="M47 72 q3 6 6 0" fill="#EE8A8A"/>'
+    + '<circle cx="30" cy="62" r="4" fill="#F3A9A0" opacity=".55"/><circle cx="70" cy="62" r="4" fill="#F3A9A0" opacity=".55"/>'
+    + bandana + hat + crown + '</svg>';
+}
+function renderTop(){
+  levelGuard();
+  var p = S.profile, li = levelInfo(S.xp), title = titleFor(li.lv);
+  document.getElementById('dogName').textContent = p.name || 'Name your dog';
+  var meta = [];
+  if (p.breed) meta.push('<span>Breed <b>' + esc(p.breed) + '</b></span>');
+  if (+p.age > 0) meta.push('<span><b>' + p.age + '</b> yr</span>');
+  if (+p.weight > 0) meta.push('<span><b>' + dispW(p.weight) + '</b> ' + wUnit() + '</span>');
+  if (p.since) meta.push('<span>together since ' + p.since + '</span>');
+  document.getElementById('dogMeta').innerHTML = convText(meta.join(''));
+  document.getElementById('titleChip').textContent = title;
+  document.getElementById('lvChip').textContent = 'Lv.' + li.lv + ' · ' + S.xp + ' XP';
+  document.getElementById('lvPin').textContent = 'Lv.' + li.lv;
+  document.getElementById('xpNow').textContent = S.xp;
+  document.getElementById('xpNeed').textContent = (S.xp - li.cur) + li.need;
+  document.getElementById('xpLeft').textContent = '· ' + (li.need - li.cur) + ' XP to next level';
+  var pct = Math.min(100, Math.round(li.cur / li.need * 100));
+  document.getElementById('xpFill').style.width = pct + '%';
+  document.getElementById('avaRing').style.setProperty('--xpdeg', Math.round(pct * 3.6) + 'deg');
+  document.getElementById('avatar').innerHTML = avatarSvg(li.lv);
+  var sc = document.getElementById('streakChip');
+  if (S.streak > 0 && (S.lastDay === todayStr() || S.lastDay === yesterdayStr())){
+    sc.className = 'streak-chip';
+    sc.textContent = '🔥 ' + S.streak + '-day streak';
+  } else {
+    sc.className = 'streak-chip cold';
+    sc.textContent = '🔥 0-day streak';
+  }
+  document.getElementById('soundBtn').textContent = S.mute ? '🔕' : '🔔';
+  document.getElementById('unitBtn').textContent = S.us ? 'oz·°F' : 'g·°C';
+  document.getElementById('qDate').textContent = todayStr();
+  document.getElementById('lblWeight').textContent = 'Weight (' + wUnit() + ')';
+  document.getElementById('lblFWeight').textContent = 'Weight (' + wUnit() + ')';
+  document.getElementById('lblWInput').textContent = "Today's weight (" + wUnit() + ')';
+  fillProfileInputs();
+}
+function fillProfileInputs(){
+  var p = S.profile;
+  document.getElementById('inName').value = p.name || '';
+  document.getElementById('inBreed').value = p.breed || '';
+  document.getElementById('inAge').value = p.age || '';
+  document.getElementById('inWeight').value = p.weight ? dispW(p.weight) : '';
+  document.getElementById('inSize').value = p.size || 'small';
+  document.getElementById('inLastWalk').value = p.since || '';
+}
+
+/* ================= quests ================= */
+function questsToday(){
+  var t = todayStr();
+  if (!S.quests[t]) S.quests[t] = {};
+  return S.quests[t];
+}
+function renderQuests(){
+  var done = questsToday();
+  var box = document.getElementById('questList');
+  box.innerHTML = '';
+  var cnt = 0;
+  for (var i = 0; i < QUESTS.length; i++){
+    var q = QUESTS[i], isDone = !!done[q.id];
+    if (isDone) cnt++;
+    var row = document.createElement('div');
+    row.className = 'quest' + (isDone ? ' done' : '');
+    row.innerHTML = '<span class="em">' + q.em + '</span>'
+      + '<span class="txt"><span class="nm">' + q.nm + '</span><span class="sub">' + q.sub + '</span></span>'
+      + '<span class="xp">+' + q.xp + '</span>'
+      + '<button class="tick" data-q="' + q.id + '" aria-label="' + q.nm + '">✓</button>';
+    box.appendChild(row);
+    (function(id, node){
+      node.querySelector('.tick').addEventListener('click', function(){ toggleQuest(id, node); });
+    })(q.id, row);
+  }
+  document.getElementById('qCount').textContent = cnt + ' / ' + QUESTS.length + ' done';
+  document.getElementById('qBar').style.width = Math.round(cnt / QUESTS.length * 100) + '%';
+}
+function toggleQuest(id, node){
+  var done = questsToday();
+  var q = null;
+  for (var i = 0; i < QUESTS.length; i++){ if (QUESTS[i].id === id) q = QUESTS[i]; }
+  if (!q) return;
+  if (done[id]){
+    done[id] = false;
+    S.xp = Math.max(0, S.xp - q.xp);
+    save(); renderTop(); renderQuests();
+    toast('Unchecked · -' + q.xp + ' XP');
+    return;
+  }
+  done[id] = true;
+  trackQuestDay();
+  S.xp += q.xp;
+  save();
+  renderQuests(); renderTop();
+  sfx('quest'); sparks(node, '✨', 8);
+  var extra = S.streak > 1 ? ' · 🔥' + S.streak + '-day streak' : '';
+  toast(q.nm + ' done +' + q.xp + ' XP' + extra, 'xp');
+  checkBadges();
+}
+
+/* ================= walk ================= */
+var timer = {on:false, sec:0, id:0};
+function fmt(sec){
+  var m = Math.floor(sec / 60), s = sec % 60;
+  return pad2(m) + ':' + pad2(s);
+}
+function renderTimer(){
+  document.getElementById('timerNum').textContent = fmt(timer.sec);
+  document.getElementById('timerNum').className = 'timer-num' + (timer.on ? ' run' : '');
+  document.getElementById('timerBtn').textContent = timer.on ? 'End walk' : 'Start walk';
+  document.getElementById('timerBtn').className = 'btn' + (timer.on ? ' berry' : '');
+}
+function startStop(){
+  if (!timer.on){
+    timer.on = true; timer.sec = 0;
+    timer.id = setInterval(function(){ timer.sec++; renderTimer(); }, 1000);
+    renderTimer(); sfx('walk'); toast('Walk started 🐾');
+  } else {
+    clearInterval(timer.id); timer.on = false;
+    var mins = Math.max(1, Math.round(timer.sec / 60));
+    S.walks.push({date: todayStr(), min: mins, poop: ''});
+    var done = questsToday();
+    var gotQuest = false;
+    if (mins >= 10 && !done.walk){ done.walk = true; gotQuest = true; }
+    S.xp += 8 + (gotQuest ? 20 : 0);
+    save();
+    renderQuests(); renderTop(); renderWalks();
+    sfx('quest'); sparks(document.getElementById('timerBtn'), '🐾', 10);
+    toast(mins + ' min walk logged +' + (8 + (gotQuest ? 20 : 0)) + ' XP' + (gotQuest ? ' · walk quest done!' : ''), 'xp');
+    checkBadges();
+    timer.sec = 0; renderTimer();
+  }
+}
+function renderWalks(){
+  var box = document.getElementById('walkLog');
+  var list = S.walks.slice(-6).reverse();
+  if (!list.length){ box.innerHTML = '<li><span class="t">—</span>No walks logged yet</li>'; return; }
+  var html = '';
+  for (var i = 0; i < list.length; i++){
+    var w = list[i];
+    html += '<li><span class="t">' + w.date.slice(5) + '</span>🚶 ' + w.min + ' min' + (w.poop ? ' · ' + w.poop : '') + '</li>';
+  }
+  var tot = 0;
+  for (var j = 0; j < S.walks.length; j++) tot += S.walks[j].min;
+  html += '<li><span class="t">Total</span>' + S.walks.length + (S.walks.length === 1 ? ' walk' : ' walks') + ' · ' + tot + ' min</li>';
+  box.innerHTML = html;
+}
+function logPoop(kind, btn){
+  S.poop.push({date: todayStr(), time: new Date().toTimeString().slice(0, 5), kind: kind});
+  if (S.walks.length){ S.walks[S.walks.length - 1].poop = kind; }
+  S.xp += 5;
+  save(); renderWalks(); renderTop();
+  var all = document.querySelectorAll('#poopRow .poop');
+  for (var i = 0; i < all.length; i++) all[i].className = 'poop';
+  btn.className = 'poop on';
+  sfx('xp'); toast(kind + ' potty logged +5 XP', 'xp');
+  var tip = kind === 'Soft' ? 'Soft stool for more than 2 days — worth a vet call.' : (kind === 'Constipated' ? 'Add water and fibre (pumpkin, sweet potato).' : 'Normal 👍 That is a healthy gut.');
+  setTimeout(function(){ toast(tip); }, 700);
+}
+
+/* ================= weight ================= */
+function addWeight(){
+  var v = parseFloat(document.getElementById('wInput').value);
+  if (!v || v <= 0){ toast('Enter a weight first'); return; }
+  var kg = readW(v);
+  S.weights.push({date: todayStr(), kg: kg});
+  S.profile.weight = kg;
+  S.xp += 10; save();
+  document.getElementById('wInput').value = '';
+  renderWeights(); renderTop(); renderFoodCalc(); renderPrices();
+  sfx('xp'); toast('Weight ' + dispW(kg) + wUnit() + ' logged +10 XP', 'xp');
+  checkBadges();
+}
+function renderWeights(){
+  var box = document.getElementById('wChart');
+  var st = document.getElementById('wStats');
+  var log = document.getElementById('wLog');
+  var arr = S.weights.slice(-10);
+  var unit = wUnit();
+  if (arr.length < 2){
+    box.innerHTML = '<div class="empty">Log weight twice and the trend appears here</div>';
+  } else {
+    var W = 320, H = 120, pad = 18;
+    var vals = [], i;
+    for (i = 0; i < arr.length; i++) vals.push(arr[i].kg);
+    var mx = Math.max.apply(null, vals), mn = Math.min.apply(null, vals);
+    if (mx === mn){ mx = mn + 1; }
+    var span = mx - mn;
+    var pts = [];
+    for (i = 0; i < arr.length; i++){
+      var x = pad + i * (W - pad * 2) / (arr.length - 1);
+      var y = H - pad - ((arr[i].kg - mn) / span) * (H - pad * 2);
+      pts.push([x, y]);
+    }
+    var line = '';
+    for (i = 0; i < pts.length; i++) line += (i ? ' L' : 'M') + pts[i][0].toFixed(1) + ' ' + pts[i][1].toFixed(1);
+    var area = line + ' L' + pts[pts.length - 1][0].toFixed(1) + ' ' + (H - pad) + ' L' + pts[0][0].toFixed(1) + ' ' + (H - pad) + ' Z';
+    var dots = '';
+    for (i = 0; i < pts.length; i++){
+      dots += '<circle cx="' + pts[i][0].toFixed(1) + '" cy="' + pts[i][1].toFixed(1) + '" r="3.4" fill="#E8712B" stroke="#FFFDF8" stroke-width="1.6"/>';
+      dots += '<text x="' + pts[i][0].toFixed(1) + '" y="' + (pts[i][1] - 8).toFixed(1) + '" font-size="9" text-anchor="middle" fill="#6B5B4E">' + dispW(arr[i].kg) + '</text>';
+    }
+    box.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Weight trend chart">'
+      + '<path d="' + area + '" fill="rgba(232,113,43,.12)"/>'
+      + '<path d="' + line + '" fill="none" stroke="#E8712B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>'
+      + dots
+      + '<text x="' + pad + '" y="' + (H - 4) + '" font-size="9" fill="#9A8878">' + arr[0].date.slice(5) + '</text>'
+      + '<text x="' + (W - pad) + '" y="' + (H - 4) + '" font-size="9" fill="#9A8878" text-anchor="end">' + arr[arr.length - 1].date.slice(5) + '</text>'
+      + '</svg>';
+  }
+  var html = '';
+  if (arr.length >= 2){
+    var diff = Math.round((arr[arr.length - 1].kg - arr[0].kg) * 100) / 100;
+    var pct = Math.round(diff / arr[0].kg * 1000) / 10;
+    html += '<span>Change <b>' + (diff > 0 ? '+' : '') + (S.us ? kg2lb(Math.abs(diff)) * (diff < 0 ? -1 : 1) : diff) + unit + '</b> (' + (pct > 0 ? '+' : '') + pct + '%)</span>';
+    if (Math.abs(pct) >= 5) html += '<span class="pill ' + (diff > 0 ? 'r' : 'y') + '">' + (diff > 0 ? 'Up 5%+ · reduce portions' : 'Down 5%+ · see your vet') + '</span>';
+  }
+  html += '<span>Entries <b>' + S.weights.length + '</b></span>';
+  st.innerHTML = html;
+  var l = S.weights.slice(-4).reverse(), lh = '';
+  for (var z = 0; z < l.length; z++) lh += '<li><span class="t">' + l[z].date.slice(5) + '</span>⚖️ ' + dispW(l[z].kg) + unit + '</li>';
+  log.innerHTML = lh || '<li><span class="t">—</span>Nothing logged yet</li>';
+}
+
+/* ================= dog years ================= */
+function humanAge(){
+  var age = parseFloat(document.getElementById('hAge').value);
+  var size = document.getElementById('hSize').value;
+  var out = document.getElementById('hResult'), rows = document.getElementById('hRows');
+  if (!age || age <= 0){
+    out.innerHTML = 'Human age <span>—</span>';
+    rows.innerHTML = '<span>Enter an age</span>';
+    return;
+  }
+  var rate = size === 'large' ? 6 : (size === 'medium' ? 5 : 4);
+  var human;
+  if (age <= 1) human = age * 15;
+  else if (age <= 2) human = 15 + (age - 1) * 9;
+  else human = 24 + (age - 2) * rate;
+  human = Math.round(human);
+  var stage = age < 1 ? 'Puppy' : (age < 7 ? 'Adult' : (age < 10 ? 'Senior' : 'Geriatric'));
+  var life = size === 'large' ? '8–10 years' : (size === 'medium' ? '11–13 years' : '14–16 years');
+  out.innerHTML = 'Human age <span>' + human + '</span>';
+  rows.innerHTML = '<span>Stage <b>' + stage + '</b></span><span>Typical lifespan <b>' + life + '</b></span>'
+    + '<span>1 yr = <b>15</b>, 2 yr = <b>24</b>, then <b>+' + rate + '</b> a year</span>';
+}
+
+/* ================= badges ================= */
+function hasBadge(id){ return !!S.badges[id]; }
+function badgeCheck(){
+  var got = [];
+  function give(id){ if (!S.badges[id]){ S.badges[id] = todayStr(); got.push(id); } }
+  if (S.walks.length >= 1) give('firstWalk');
+  if ((S.streakBest || 0) >= 3) give('streak3');
+  if ((S.streakBest || 0) >= 7) give('streak7');
+  var rk = Object.keys(S.recipes).length;
+  if (rk >= 1) give('firstRecipe');
+  if (rk >= 5) give('chef5');
+  if (rk >= 10) give('chef10');
+  var sc = 0, k;
+  for (k in SENIOR_CHECKS){ if (S.senior[SENIOR_CHECKS[k].id]) sc++; }
+  if (sc >= SENIOR_CHECKS.length) give('seniorCheck');
+  var vc = 0;
+  for (k in VAX_PUPPY){ if (S.vax[VAX_PUPPY[k].id]) vc++; }
+  if (vc >= VAX_PUPPY.length) give('vaccineMaster');
+  if (S.weights.length >= 5) give('weight5');
+  if (S.walks.length >= 10) give('walk10');
+  if (S.reg.no && S.reg.no.length >= 8) give('registered');
+  if (levelInfo(S.xp).lv >= 5) give('level5');
+  return got;
+}
+function checkBadges(){
+  var got = badgeCheck();
+  if (!got.length){ renderBadges(); return; }
+  save(); renderBadges();
+  for (var i = 0; i < got.length; i++){
+    var b = null;
+    for (var j = 0; j < BADGES.length; j++){ if (BADGES[j].id === got[i]) b = BADGES[j]; }
+    if (!b) continue;
+    (function(bb, delay){
+      setTimeout(function(){
+        toast('🎖️ Badge earned · ' + bb.n, 'badge');
+        sfx('badge');
+        var el = document.querySelector('.bg[data-b="' + bb.id + '"]');
+        sparks(el, '🎉', 10);
+      }, delay);
+    })(b, i * 500);
+  }
+}
+function renderBadges(){
+  var box = document.getElementById('badgeGrid'), cnt = 0, html = '';
+  for (var i = 0; i < BADGES.length; i++){
+    var b = BADGES[i], on = hasBadge(b.id);
+    if (on) cnt++;
+    html += '<button class="bg' + (on ? ' on' : '') + '" data-b="' + b.id + '" title="' + b.c + '">'
+      + '<span class="i">' + (on ? b.i : '🔒') + '</span><span class="n">' + b.n + '</span></button>';
+  }
+  box.innerHTML = html;
+  document.getElementById('badgeCount').textContent = cnt + ' / ' + BADGES.length + ' collected';
+  document.getElementById('badgeBar').style.width = Math.round(cnt / BADGES.length * 100) + '%';
+  var btns = box.querySelectorAll('.bg');
+  for (var k = 0; k < btns.length; k++){
+    (function(node){
+      node.addEventListener('click', function(){
+        var id = node.getAttribute('data-b'), bb = null;
+        for (var m = 0; m < BADGES.length; m++){ if (BADGES[m].id === id) bb = BADGES[m]; }
+        if (!bb) return;
+        if (hasBadge(bb.id)) toast(bb.i + ' ' + bb.n + ' · ' + bb.c + ' (' + S.badges[bb.id] + ')');
+        else toast('🔒 ' + bb.n + ' · ' + bb.c);
+        sfx('xp');
+      });
+    })(btns[k]);
+  }
+}
+
+/* ================= recipes ================= */
+var curTag = 'All';
+function renderRecipes(){
+  var box = document.getElementById('recipeList');
+  var html = '', shown = 0;
+  for (var i = 0; i < RECIPES.length; i++){
+    var r = RECIPES[i];
+    if (curTag !== 'All' && r.tags.indexOf(curTag) < 0) continue;
+    shown++;
+    var tags = '';
+    for (var t = 0; t < r.tags.length; t++) tags += '<span class="tag">' + r.tags[t] + '</span>';
+    var ing = '';
+    for (var g = 0; g < r.ing.length; g++) ing += '<li>' + r.ing[g] + '</li>';
+    var steps = '';
+    for (var s = 0; s < r.steps.length; s++) steps += '<li>' + r.steps[s] + '</li>';
+    var made = S.recipes[r.id];
+    var body = '<h4>Ingredients</h4><ul>' + ing + '</ul>'
+      + '<h4>Method</h4><ol>' + steps + '</ol>'
+      + '<div class="storebox">🧊 Storage · ' + r.store + '</div>'
+      + '<div class="warnbox">⚠️ ' + r.warn + '</div>'
+      + '<div class="rcp-f"><button class="btn sm" data-made="' + r.id + '">I made this +30 XP</button>'
+      + '<span class="by">' + (made ? '✓ served ' + made : '') + '</span></div>';
+    html += '<div class="card rcp" data-r="' + r.id + '">'
+      + '<div class="rcp-h"><span class="rcp-em">' + r.em + '</span>'
+      + '<span class="rcp-t"><h3>' + r.name + '</h3><span class="tags">' + tags + '<span class="tag">⏱ ' + r.time + '</span><span class="tag">🔥 ' + r.kcal + '</span></span></span>'
+      + '<span style="color:var(--ink3);font-size:12px">▾</span></div>'
+      + '<div class="rcp-b">' + convText(body) + '</div></div>';
+  }
+  box.innerHTML = html;
+  document.getElementById('rcpCount').textContent = RECIPES.length + ' recipes · ' + shown + ' shown';
+  var heads = box.querySelectorAll('.rcp-h');
+  for (var h = 0; h < heads.length; h++){
+    (function(node){
+      node.addEventListener('click', function(){
+        var card = node.parentNode;
+        var open = card.className.indexOf('open') >= 0;
+        card.className = 'card rcp' + (open ? '' : ' open');
+        if (!open) sfx('xp');
+      });
+    })(heads[h]);
+  }
+  var btns = box.querySelectorAll('[data-made]');
+  for (var b = 0; b < btns.length; b++){
+    (function(node){
+      node.addEventListener('click', function(ev){
+        ev.stopPropagation();
+        madeIt(node.getAttribute('data-made'), node);
+      });
+    })(btns[b]);
+  }
+}
+function madeIt(id, node){
+  if (S.recipes[id]){ toast('Already logged this one'); return; }
+  S.recipes[id] = todayStr();
+  var done = questsToday();
+  var extra = 0;
+  if (!done.cook){ done.cook = true; extra = 30; }
+  S.xp += 30 + extra;
+  trackQuestDay();
+  save(); renderRecipes(); renderQuests(); renderTop();
+  sfx('quest'); sparks(node, '🍲', 9);
+  toast('Treat cooked! +' + (30 + extra) + ' XP' + (extra ? ' · treat quest done' : ''), 'xp');
+  checkBadges();
+}
+
+/* ================= feeding ================= */
+function renderFoodCalc(){
+  var wIn = parseFloat(document.getElementById('fWeight').value);
+  var w = wIn ? readW(wIn) : (S.profile.weight || 0);
+  var f = parseFloat(document.getElementById('fStage').value) || 1.6;
+  var kcal = parseFloat(document.getElementById('fKcal').value) || 360;
+  var meals = parseInt(document.getElementById('fMeals').value, 10) || 2;
+  var big = document.getElementById('fBig'), rows = document.getElementById('fRows');
+  if (!w){ big.textContent = 'Feeding — g'; rows.innerHTML = '<span>Enter a weight</span>'; return; }
+  var rer = 70 * Math.pow(w, 0.75);
+  var mer = rer * f;
+  var treat = mer * 0.1;
+  var grams = (mer - treat) / kcal * 100;
+  if (S.us){
+    var oz = grams * 0.035274;
+    big.innerHTML = 'Feed ' + oz.toFixed(1) + ' oz <small>(' + Math.round(mer) + ' kcal)</small>';
+    rows.innerHTML = '<span>RER <b>' + Math.round(rer) + '</b> kcal</span>'
+      + '<span>MER <b>' + Math.round(mer) + '</b> kcal</span>'
+      + '<span>Per meal <b>' + (oz / meals).toFixed(1) + '</b> oz × ' + meals + '</span>'
+      + '<span>Cups <b>' + (grams / 100).toFixed(2) + '</b> (approx)</span>'
+      + '<span>Treat budget <b>' + Math.round(treat) + '</b> kcal</span>';
+  } else {
+    big.innerHTML = 'Feed ' + Math.round(grams) + ' g <small>(' + Math.round(mer) + ' kcal)</small>';
+    rows.innerHTML = '<span>RER <b>' + Math.round(rer) + '</b> kcal</span>'
+      + '<span>MER <b>' + Math.round(mer) + '</b> kcal</span>'
+      + '<span>Per meal <b>' + Math.round(grams / meals) + '</b> g × ' + meals + '</span>'
+      + '<span>Cups <b>' + (grams / 100).toFixed(2) + '</b> (approx)</span>'
+      + '<span>Treat budget <b>' + Math.round(treat) + '</b> kcal</span>';
+  }
+  var per = mer * 0.1;
+  document.getElementById('treatCap').innerHTML = '<span>Daily calories <b>' + Math.round(mer) + ' kcal</b></span>'
+    + '<span>Treat limit <b>' + Math.round(per) + ' kcal</b></span>'
+    + '<span>≈ sweet potato <b>' + convText(Math.round(per / 1.1) + 'g') + '</b> · chicken <b>' + convText(Math.round(per / 1.65) + 'g') + '</b></span>';
+}
+function renderPrices(){
+  var fp = parseFloat(document.getElementById('pFoodPrice').value);
+  var fsLb = parseFloat(document.getElementById('pFoodSize').value);
+  var pp = parseFloat(document.getElementById('pPadPrice').value);
+  var pc = parseFloat(document.getElementById('pPadCount').value);
+  var rows = document.getElementById('pRows');
+  var out = [];
+  if (fp > 0 && fsLb > 0){
+    var perLb = fp / fsLb;
+    out.push('<span>Food <b>$' + perLb.toFixed(2) + '</b> / lb</span>');
+    var wIn = parseFloat(document.getElementById('fWeight').value);
+    var w = wIn ? readW(wIn) : S.profile.weight;
+    if (w){
+      var mer = 70 * Math.pow(w, 0.75) * (parseFloat(document.getElementById('fStage').value) || 1.6) * 0.9;
+      var grams = mer / (parseFloat(document.getElementById('fKcal').value) || 360) * 100;
+      var perDay = grams / 453.6 * perLb;
+      out.push('<span>Per day <b>$' + perDay.toFixed(2) + '</b></span>');
+      out.push('<span>Per month <b>$' + (perDay * 30).toFixed(2) + '</b></span>');
+    }
+  } else {
+    out.push('<span>Enter bag price and size to see cost per lb</span>');
+  }
+  if (pp > 0 && pc > 0) out.push('<span>Pad <b>$' + (pp / pc).toFixed(2) + '</b> each</span>');
+  rows.innerHTML = out.join('');
+  renderPadMonth();
+}
+function renderPadMonth(){
+  var day = parseInt(document.getElementById('padDay').value, 10) || 4;
+  var unit = parseFloat(document.getElementById('padUnit').value);
+  var box = document.getElementById('padMonth');
+  if (!unit || unit <= 0){ box.innerHTML = '<span>Enter a cost per pad</span>'; return; }
+  box.innerHTML = '<span><b>' + day + '</b> pads a day · <b>' + (day * 30) + '</b> a month</span>'
+    + '<span>Monthly cost <b>$' + (unit * day * 30).toFixed(2) + '</b></span>';
+}
+function amazon(q){ return 'https://www.amazon.com/s?k=' + encodeURIComponent(q); }
+function renderTables(){
+  var ft = document.getElementById('foodTable');
+  var html = '<tr><th>Food</th><th class="n">Bag</th><th class="n">Price</th><th class="n">Per lb</th><th class="n">Per 1,000 kcal</th><th>Search</th></tr>';
+  for (var i = 0; i < FOODIS.length; i++){
+    var f = FOODIS[i], lb = f.g / 453.6;
+    html += '<tr><td>' + f.b + '</td><td class="n">' + lb.toFixed(1) + ' lb</td>'
+      + '<td class="n">$' + f.p.toFixed(2) + '</td>'
+      + '<td class="n"><b>$' + (f.p / lb).toFixed(2) + '</b></td>'
+      + '<td class="n">$' + (f.p / (f.g * f.k / 100) * 1000).toFixed(2) + '</td>'
+      + '<td><a href="' + amazon(f.b) + '" target="_blank" rel="noopener">Amazon</a></td></tr>';
+  }
+  ft.innerHTML = html;
+  var pt = document.getElementById('padTable');
+  var ph = '<tr><th>Pads</th><th class="n">Count</th><th class="n">Price</th><th class="n">Each</th><th class="n">Month (4/day)</th><th>Search</th></tr>';
+  for (var j = 0; j < PADS.length; j++){
+    var p = PADS[j], unit = p.p / p.n;
+    ph += '<tr><td>' + p.b + '</td><td class="n">' + p.n + '</td><td class="n">$' + p.p.toFixed(2) + '</td>'
+      + '<td class="n"><b>$' + unit.toFixed(2) + '</b></td>'
+      + '<td class="n">$' + (unit * 120).toFixed(2) + '</td>'
+      + '<td><a href="' + amazon(p.b) + '" target="_blank" rel="noopener">Amazon</a></td></tr>';
+  }
+  pt.innerHTML = ph;
+}
+
+/* ================= senior ================= */
+function renderDq(){
+  var box = document.getElementById('dqList'), html = '';
+  for (var i = 0; i < DISHAAL.length; i++){
+    var d = DISHAAL[i], val = S.dq[d.id];
+    var has = typeof val === 'number';
+    html += '<div class="dq" data-d="' + d.id + '"><div class="q">' + d.q + '<small>' + d.s + '</small></div>'
+      + '<div class="opts">'
+      + '<button class="opt n0' + (has && val === 0 ? ' on' : '') + '" data-v="0">No</button>'
+      + '<button class="opt n1' + (has && val === 1 ? ' on' : '') + '" data-v="1">Sometimes</button>'
+      + '<button class="opt n2' + (has && val === 2 ? ' on' : '') + '" data-v="2">Often</button>'
+      + '</div></div>';
+  }
+  box.innerHTML = html;
+  var rows = box.querySelectorAll('.dq');
+  for (var r = 0; r < rows.length; r++){
+    (function(row){
+      var opts = row.querySelectorAll('.opt');
+      for (var o = 0; o < opts.length; o++){
+        (function(btn){
+          btn.addEventListener('click', function(){
+            S.dq[row.getAttribute('data-d')] = parseInt(btn.getAttribute('data-v'), 10);
+            save(); renderDq(); sfx('xp');
+          });
+        })(opts[o]);
+      }
+    })(rows[r]);
+  }
+  var score = 0, answered = 0;
+  for (var k = 0; k < DISHAAL.length; k++){
+    if (typeof S.dq[DISHAAL[k].id] === 'number'){ score += S.dq[DISHAAL[k].id]; answered++; }
+  }
+  var state, desc, color;
+  if (!answered){ state = 'Not answered yet'; desc = 'Answer all seven to see a score and next step.'; color = 'var(--line)'; }
+  else if (score <= 2){ state = 'Typical range (0–2)'; desc = 'No clear change yet. Re-check every 6 months.'; color = 'var(--leaf)'; }
+  else if (score <= 5){ state = 'Watch closely (3–5)'; desc = 'Adjust the environment and re-check in 2–4 weeks. If it continues, see your vet.'; color = 'var(--honey)'; }
+  else if (score <= 9){ state = 'Borderline (6–9)'; desc = 'Book a cognitive exam and bloodwork with your vet.'; color = 'var(--tang)'; }
+  else { state = 'See a vet soon (10+)'; desc = 'Arrange a vet visit quickly. Diet, enrichment and medication can slow progression.'; color = 'var(--berry)'; }
+  if (answered && answered < DISHAAL.length) desc = answered + '/7 answered · ' + desc;
+  document.getElementById('dqState').textContent = state;
+  document.getElementById('dqDesc').textContent = desc;
+  var ring = document.getElementById('dqRing');
+  ring.textContent = score;
+  ring.style.borderColor = color;
+}
+function renderSenior(){
+  var box = document.getElementById('seniorChecks'), html = '', cnt = 0;
+  for (var i = 0; i < SENIOR_CHECKS.length; i++){
+    var c = SENIOR_CHECKS[i], on = !!S.senior[c.id];
+    if (on) cnt++;
+    html += '<label class="check' + (on ? ' on' : '') + '"><input type="checkbox" data-s="' + c.id + '"' + (on ? ' checked' : '') + '>'
+      + '<span><b>' + c.t + '</b><br><span class="hint">' + c.d + '</span></span></label>';
+  }
+  box.innerHTML = html;
+  var inputs = box.querySelectorAll('input');
+  for (var k = 0; k < inputs.length; k++){
+    (function(inp){
+      inp.addEventListener('change', function(){
+        S.senior[inp.getAttribute('data-s')] = inp.checked;
+        if (inp.checked) S.xp += 5;
+        save(); renderSenior(); renderTop();
+        if (inp.checked){ sfx('xp'); sparks(inp.parentNode, '✅', 5); }
+        checkBadges();
+      });
+    })(inputs[k]);
+  }
+  document.getElementById('seniorCount').textContent = cnt + ' / ' + SENIOR_CHECKS.length + ' done';
+  document.getElementById('seniorBar').style.width = Math.round(cnt / SENIOR_CHECKS.length * 100) + '%';
+}
+function renderVet(){
+  var val = document.getElementById('vetDate').value;
+  if (val){ S.vetDate = val; save(); }
+  var out = document.getElementById('vetDday'), rows = document.getElementById('vetRows');
+  if (!S.vetDate){ out.textContent = 'Add a date'; rows.innerHTML = '<span>Enter the last exam date</span>'; return; }
+  var parts = S.vetDate.split('-');
+  var last = new Date(+parts[0], +parts[1] - 1, +parts[2]);
+  var next = new Date(last.getTime());
+  next.setMonth(next.getMonth() + 6);
+  var now = new Date(); now.setHours(0, 0, 0, 0);
+  var days = Math.round((next - now) / 86400000);
+  var nStr = next.getFullYear() + '-' + pad2(next.getMonth() + 1) + '-' + pad2(next.getDate());
+  if (days > 0) out.innerHTML = 'D-' + days + ' <small>' + nStr + '</small>';
+  else out.innerHTML = days === 0 ? 'Due today' : Math.abs(days) + ' days overdue <small>' + nStr + '</small>';
+  rows.innerHTML = '<span>Last exam <b>' + S.vetDate + '</b></span><span>Next due <b>' + nStr + '</b></span>'
+    + (days < 0 ? '<span class="pill r">Overdue</span>' : (days <= 14 ? '<span class="pill y">Within 2 weeks · book it</span>' : ''));
+}
+
+/* ================= vaccines ================= */
+function renderVax(){
+  function list(arr, boxId){
+    var box = document.getElementById(boxId), html = '';
+    for (var i = 0; i < arr.length; i++){
+      var v = arr[i], on = !!S.vax[v.id];
+      html += '<label class="vac"><span class="wk">' + v.wk + '</span>'
+        + '<span class="nm2">' + v.nm + '<small>' + v.note + (on ? ' · ' + S.vax[v.id] : '') + '</small></span>'
+        + '<input type="checkbox" data-vax="' + v.id + '"' + (on ? ' checked' : '') + '></label>';
+    }
+    box.innerHTML = html;
+    var inputs = box.querySelectorAll('input');
+    for (var k = 0; k < inputs.length; k++){
+      (function(inp){
+        inp.addEventListener('change', function(){
+          var id = inp.getAttribute('data-vax');
+          if (inp.checked){ S.vax[id] = todayStr(); S.xp += 12; sfx('quest'); sparks(inp, '💉', 6); toast('Vaccine logged +12 XP', 'xp'); }
+          else { delete S.vax[id]; S.xp = Math.max(0, S.xp - 12); }
+          save(); renderVax(); renderTop(); checkBadges();
+        });
+      })(inputs[k]);
+    }
+  }
+  list(VAX_PUPPY, 'vaxPuppy');
+  list(VAX_ADULT, 'vaxAdult');
+}
+function renderHw(){
+  var yr = new Date().getFullYear();
+  var box = document.getElementById('hwGrid'), html = '', cnt = 0;
+  var curM = new Date().getMonth();
+  for (var m = 1; m <= 12; m++){
+    var key = yr + '-' + pad2(m);
+    var on = !!S.hw[key];
+    if (on) cnt++;
+    html += '<button class="mth' + (on ? ' on' : '') + (m === curM + 1 ? ' cur' : '') + '" data-hw="' + key + '">' + m + '</button>';
+  }
+  box.innerHTML = html;
+  var btns = box.querySelectorAll('.mth');
+  for (var i = 0; i < btns.length; i++){
+    (function(btn){
+      btn.addEventListener('click', function(){
+        var key = btn.getAttribute('data-hw');
+        if (S.hw[key]){ delete S.hw[key]; S.xp = Math.max(0, S.xp - 10); toast('Unchecked · -10 XP'); }
+        else { S.hw[key] = true; S.xp += 10; sfx('quest'); sparks(btn, '🪱', 5); toast('Heartworm prevention logged +10 XP', 'xp'); }
+        save(); renderHw(); renderTop();
+      });
+    })(btns[i]);
+  }
+  document.getElementById('hwCount').textContent = cnt + ' / 12 months';
+  document.getElementById('hwBar').style.width = Math.round(cnt / 12 * 100) + '%';
+  var last = '';
+  for (var m2 = 12; m2 >= 1; m2--){
+    if (S.hw[yr + '-' + pad2(m2)]){ last = m2; break; }
+  }
+  document.getElementById('hwStat').innerHTML = '<span>' + yr + ' · <b>' + cnt + '</b> months logged</span>'
+    + '<span>Last <b>' + (last || '—') + '</b></span>'
+    + (cnt > 0 ? '' : '<span class="pill y">Nothing logged yet</span>');
+}
+
+/* ================= toxic foods ================= */
+function renderToxics(){
+  var q = (document.getElementById('toxSearch').value || '').trim().toLowerCase();
+  function match(item){
+    if (!q) return true;
+    var hay = (item.n + ' ' + (item.alt || '') + ' ' + (item.sym || '') + ' ' + (item.act || '')).toLowerCase();
+    return hay.indexOf(q) >= 0;
+  }
+  var box = document.getElementById('toxList'), html = '', cnt = 0;
+  for (var i = 0; i < TOXICS.length; i++){
+    var t = TOXICS[i];
+    if (!match(t)) continue;
+    cnt++;
+    var cls = t.lv === 'Severe' ? 'r' : (t.lv === 'High' ? 'y' : 'g');
+    html += '<div class="food"><span class="em">' + t.em + '</span><div class="b">'
+      + '<div class="h"><b>' + t.n + '</b><span class="pill ' + cls + '">' + t.lv + '</span></div>'
+      + '<div class="d"><em>Symptoms</em> ' + t.sym + '</div>'
+      + '<div class="d"><b>What to do</b> ' + t.act + '</div>'
+      + '</div></div>';
+  }
+  if (!cnt) html = '<div class="empty">Nothing matched. Try another name.<br><span class="hint">e.g. grape, xylitol, bone</span></div>';
+  box.innerHTML = html;
+  var sbox = document.getElementById('safeList'), shtml = '', scnt = 0;
+  for (var j = 0; j < SAFES.length; j++){
+    var s = SAFES[j];
+    if (q && s.n.toLowerCase().indexOf(q) < 0) continue;
+    scnt++;
+    shtml += '<div class="food"><span class="em">✅</span><div class="b"><div class="h"><b>' + s.n + '</b></div><div class="d">' + s.note + '</div></div></div>';
+  }
+  if (!scnt) shtml = '<div class="empty">No safe food matched that search.</div>';
+  sbox.innerHTML = shtml;
+  document.getElementById('toxCount').innerHTML = 'Dangerous list <b>' + TOXICS.length + '</b> foods · <b>' + cnt + '</b> shown · safe list <b>' + SAFES.length + '</b> · <b>' + scnt + '</b> shown';
+  var picks = ['grape', 'chocolate', 'onion', 'xylitol', 'bone'];
+  var chips = '';
+  for (var c = 0; c < picks.length; c++) chips += '<button class="tag" data-pick="' + picks[c] + '">' + picks[c] + '</button>';
+  var chipBox = document.getElementById('safeChips');
+  chipBox.innerHTML = chips;
+  var cbs = chipBox.querySelectorAll('[data-pick]');
+  for (var d = 0; d < cbs.length; d++){
+    (function(node){
+      node.addEventListener('click', function(){
+        document.getElementById('toxSearch').value = node.getAttribute('data-pick');
+        renderToxics();
+      });
+    })(cbs[d]);
+  }
+}
+
+/* ================= microchip / emergency card ================= */
+function renderReg(){
+  var type = document.getElementById('regType').value;
+  var no = document.getElementById('regNo').value.trim();
+  var date = document.getElementById('regDate').value;
+  var vet = document.getElementById('regVet').value.trim();
+  var note = document.getElementById('regNote').value.trim();
+  var out = document.getElementById('regOut');
+  if (!no && !vet){
+    out.innerHTML = '<p class="hint" style="margin-top:10px">Save a chip number and your vet to have an emergency card ready.</p>';
+    return;
+  }
+  out.innerHTML = '<div class="reg-out">' + (no ? '💾 ' + no : '—') + '</div>'
+    + '<p class="hint">' + type + (date ? ' · implanted ' + date : '') + '</p>'
+    + (vet ? '<p class="hint">🏥 ' + esc(vet) + '</p>' : '')
+    + (note ? '<p class="hint">💊 ' + esc(note) + '</p>' : '');
+}
+
+/* ================= tabs · init ================= */
+function setTab(name){
+  var tabs = document.querySelectorAll('.tab');
+  for (var i = 0; i < tabs.length; i++) tabs[i].className = 'tab' + (tabs[i].getAttribute('data-tab') === name ? ' on' : '');
+  var panels = document.querySelectorAll('.panel');
+  for (var j = 0; j < panels.length; j++) panels[j].className = 'panel' + (panels[j].id === 'tab-' + name ? ' on' : '');
+  S.tab = name; save();
+  window.scrollTo({top:0, behavior:'smooth'});
+  sfx('xp');
+}
+function renderAll(){
+  renderTop(); renderQuests(); renderTimer(); renderWalks(); renderWeights();
+  renderBadges(); renderRecipes(); renderFoodCalc(); renderPrices(); renderTables();
+  renderDq(); renderSenior(); renderVax(); renderHw(); renderToxics();
+}
+function init(){
+  var p = S.profile;
+  document.getElementById('fWeight').value = p.weight ? dispW(p.weight) : '';
+  document.getElementById('hAge').value = p.age || '';
+  document.getElementById('hSize').value = p.size || 'small';
+  document.getElementById('wInput').placeholder = p.weight ? dispW(p.weight) : '';
+  document.getElementById('regType').value = S.reg.type || 'Microchip (ISO)';
+  document.getElementById('regNo').value = S.reg.no || '';
+  document.getElementById('regDate').value = S.reg.date || '';
+  document.getElementById('regVet').value = S.reg.vet || '';
+  document.getElementById('regNote').value = S.reg.note || '';
+  document.getElementById('vetDate').value = S.vetDate || '';
+  renderAll(); humanAge(); renderVet(); renderReg();
+  var tabs = document.querySelectorAll('.tab');
+  for (var i = 0; i < tabs.length; i++){
+    (function(btn){ btn.addEventListener('click', function(){ setTab(btn.getAttribute('data-tab')); }); })(tabs[i]);
+  }
+  document.getElementById('soundBtn').addEventListener('click', function(){
+    S.mute = !S.mute; save(); renderTop();
+    if (!S.mute) sfx('quest');
+    toast(S.mute ? 'Sound off 🔕' : 'Sound on 🔔');
+  });
+  document.getElementById('unitBtn').addEventListener('click', function(){
+    S.us = !S.us;
+    var kg = S.profile.weight || 0;
+    // re-render keeps values metric internally
+    save();
+    document.getElementById('fWeight').value = kg ? dispW(kg) : '';
+    document.getElementById('inWeight').value = kg ? dispW(kg) : '';
+    document.getElementById('wInput').placeholder = kg ? dispW(kg) : '';
+    renderAll(); humanAge(); toast(S.us ? 'US units: oz · °F · lb' : 'Metric units: g · °C · kg');
+  });
+  document.getElementById('editBtn').addEventListener('click', function(){
+    var box = document.getElementById('pfEdit');
+    box.className = 'pf-edit' + (box.className.indexOf('on') >= 0 ? '' : ' on');
+    if (box.className.indexOf('on') >= 0) document.getElementById('inName').focus();
+  });
+  document.getElementById('cancelPf').addEventListener('click', function(){
+    document.getElementById('pfEdit').className = 'pf-edit';
+  });
+  document.getElementById('savePf').addEventListener('click', function(){
+    S.profile.name = document.getElementById('inName').value.trim();
+    S.profile.breed = document.getElementById('inBreed').value.trim();
+    S.profile.age = parseFloat(document.getElementById('inAge').value) || 0;
+    var wv = parseFloat(document.getElementById('inWeight').value);
+    S.profile.weight = wv ? readW(wv) : 0;
+    S.profile.size = document.getElementById('inSize').value;
+    S.profile.since = document.getElementById('inLastWalk').value;
+    save();
+    document.getElementById('pfEdit').className = 'pf-edit';
+    document.getElementById('fWeight').value = S.profile.weight ? dispW(S.profile.weight) : '';
+    document.getElementById('hAge').value = S.profile.age || '';
+    document.getElementById('hSize').value = S.profile.size || 'small';
+    document.getElementById('wInput').placeholder = S.profile.weight ? dispW(S.profile.weight) : '';
+    renderAll(); humanAge();
+    sfx('quest'); toast('Profile saved 🐾');
+  });
+  document.getElementById('timerBtn').addEventListener('click', startStop);
+  var poops = document.querySelectorAll('#poopRow .poop');
+  for (var pi = 0; pi < poops.length; pi++){
+    (function(btn){ btn.addEventListener('click', function(){ logPoop(btn.getAttribute('data-poop'), btn); }); })(poops[pi]);
+  }
+  document.getElementById('wAdd').addEventListener('click', addWeight);
+  document.getElementById('wInput').addEventListener('keydown', function(ev){ if (ev.key === 'Enter') addWeight(); });
+  document.getElementById('hAge').addEventListener('input', humanAge);
+  document.getElementById('hSize').addEventListener('change', humanAge);
+  document.getElementById('fWeight').addEventListener('input', renderFoodCalc);
+  document.getElementById('fStage').addEventListener('change', renderFoodCalc);
+  document.getElementById('fKcal').addEventListener('input', renderFoodCalc);
+  document.getElementById('fMeals').addEventListener('change', renderFoodCalc);
+  var chips = document.querySelectorAll('#rcpChips .chip');
+  for (var ci = 0; ci < chips.length; ci++){
+    (function(btn){
+      btn.addEventListener('click', function(){
+        curTag = btn.getAttribute('data-tag');
+        for (var q = 0; q < chips.length; q++) chips[q].className = 'chip';
+        btn.className = 'chip on';
+        renderRecipes(); sfx('xp');
+      });
+    })(chips[ci]);
+  }
+  document.getElementById('pFoodPrice').addEventListener('input', renderPrices);
+  document.getElementById('pFoodSize').addEventListener('input', renderPrices);
+  document.getElementById('pPadPrice').addEventListener('input', renderPrices);
+  document.getElementById('pPadCount').addEventListener('input', renderPrices);
+  document.getElementById('padDay').addEventListener('input', renderPadMonth);
+  document.getElementById('padUnit').addEventListener('input', renderPadMonth);
+  document.getElementById('vetDate').addEventListener('change', renderVet);
+  document.getElementById('toxSearch').addEventListener('input', renderToxics);
+  document.getElementById('toxClear').addEventListener('click', function(){
+    document.getElementById('toxSearch').value = ''; renderToxics();
+  });
+  document.getElementById('regSave').addEventListener('click', function(){
+    S.reg.type = document.getElementById('regType').value;
+    S.reg.no = document.getElementById('regNo').value.trim();
+    S.reg.date = document.getElementById('regDate').value;
+    S.reg.vet = document.getElementById('regVet').value.trim();
+    S.reg.note = document.getElementById('regNote').value.trim();
+    save(); renderReg(); sfx('quest');
+    toast(S.reg.no ? 'Microchip and vet saved' : 'Add a microchip number');
+    checkBadges();
+  });
+  document.getElementById('regCopy').addEventListener('click', function(){
+    var no = document.getElementById('regNo').value.trim();
+    if (!no){ toast('No chip number yet'); return; }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(no).then(function(){ toast('Chip number copied'); }, function(){ toast('Copy failed'); });
+    } else { toast('Copy is not available here'); }
+  });
+  if (S.tab && S.tab !== 'today') setTab(S.tab);
+  if (window.gtag && typeof window.gtag === 'function'){ window.gtag('event', 'page_view', {page_title:'dog-care-en'}); }
+}
+document.addEventListener('DOMContentLoaded', init);
+</script>
+</body>
+</html>
